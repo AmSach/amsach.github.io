@@ -1,0 +1,74 @@
+{
+  "identity": {
+    "name": "Alex Rivera",
+    "roleTitle": "Software Engineer",
+    "domain": "alexrivera.dev",
+    "location": "San Francisco, US",
+    "timezone": "America/Los_Angeles"
+  },
+  "about": {
+    "headline": "Systems, developer tools, and open source.",
+    "intro": "Find me on GitHub or reach out directly.",
+    "bio": [
+      "I'm a systems and full-stack engineer focused on high-performance developer tools, distributed storage engines, and interactive web experiences."
+    ],
+    "availability": "Senior Software Engineer at CloudScale",
+    "contactLabel": "Email",
+    "contactValue": "hello@alexrivera.dev",
+    "links": [
+      ["GitHub", "https://github.com/alexrivera"],
+      ["LinkedIn", "https://www.linkedin.com/in/alexrivera"]
+    ],
+    "scope": ["Systems", "WebGL", "Tooling", "Open Source"],
+    "blocks": [
+      ["Stack", ["Rust", "TypeScript", "Go", "Three.js", "WebAssembly"]],
+      ["Experience", ["CloudScale", "DevFlow", "OpenTrace"]]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "PulseDB",
+      "kind": "Open source",
+      "headline": "Sub-millisecond embedded time-series storage.",
+      "desc": "An embedded time-series storage engine written in Rust with vectorized compression, memory-mapped segments, and a zero-allocation query iterator.",
+      "role": "Creator & Maintainer",
+      "tags": ["Rust", "Storage", "SIMD"],
+      "captions": ["Engine", "Benchmarks"],
+      "url": "https://github.com/alexrivera/pulsedb"
+    },
+    {
+      "slot": "shield-tower",
+      "title": "TermFlow",
+      "kind": "Tooling",
+      "headline": "Orchestrate local services from one manifest.",
+      "desc": "A fast terminal multiplexer and task runner with live dependency graphs, automatic port conflict detection, and structured log filtering.",
+      "role": "Creator",
+      "tags": ["Go", "CLI", "Linux"],
+      "captions": ["Graph", "Logs"],
+      "url": "https://github.com/alexrivera/termflow"
+    },
+    {
+      "slot": "bynar",
+      "title": "TraceKit",
+      "kind": "Web app",
+      "headline": "Zero-overhead OpenTelemetry trace viewer.",
+      "desc": "Inspect distributed traces, flamegraphs, and critical paths directly in the browser from JSONL trace dumps with no backend required.",
+      "role": "Lead Engineer",
+      "tags": ["TypeScript", "Canvas", "OTel"],
+      "captions": ["Flamegraph", "Spans"],
+      "url": "https://github.com/alexrivera/tracekit"
+    },
+    {
+      "slot": "map",
+      "title": "SchemaSync",
+      "kind": "CI / DB",
+      "headline": "Catch risky database migrations in CI.",
+      "desc": "Automated migration analyzer that parses SQL and ORM diffs, simulates lock contention, and posts safety reports on pull requests.",
+      "role": "Author",
+      "tags": ["Python", "PostgreSQL", "CI"],
+      "captions": ["Diff", "Report"],
+      "url": "https://github.com/alexrivera/schemasync"
+    }
+  ]
+}
