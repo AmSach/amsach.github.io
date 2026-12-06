@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <rect width="800" height="460" rx="10" fill="#0e0e11"/>
+  <rect x="1" y="1" width="798" height="458" rx="9" fill="none" stroke="#26262e" stroke-width="2"/>
+  <rect width="800" height="38" rx="10" fill="#16161b"/>
+  <circle cx="24" cy="19" r="5" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="19" r="5" fill="#27c93f"/>
+  <text x="400" y="23" text-anchor="middle" fill="#8b8b99" font-family="monospace" font-size="12">#37 whispervault - TypeScript</text>
+  <text x="36" y="76" fill="#34d399" font-family="monospace" font-size="14" font-weight="bold">$ inspect --rank #37 AmSach/whispervault</text>
+  <text x="36" y="108" fill="#ebe6db" font-family="monospace" font-size="22" font-weight="bold">whispervault</text>
+  <text x="764" y="108" text-anchor="end" fill="#34d399" font-family="monospace" font-size="18" font-weight="bold">TCS 42/100</text>
+  <text x="36" y="138" fill="#8fd0ee" font-family="monospace" font-size="13">Tier A // Core AI &amp; Engines  |  In-Browser WebGPU RAG · TypeScript</text>
+  <rect x="36" y="156" width="680" height="8" rx="4" fill="#1b1b22"/>
+  <rect x="36" y="156" width="285" height="8" rx="4" fill="#34d399"/>
+  <rect x="36" y="184" width="728" height="142" rx="6" fill="#141418" stroke="#23232b"/>
+  <text x="54" y="218" fill="#e5e7eb" font-family="monospace" font-size="13.5">100% local in-browser second brain powered by WebGPU LLM inference</text>
+  <text x="54" y="246" fill="#cbd5e1" font-family="monospace" font-size="13.5">and client-side IndexedDB vector RAG with zero server round-trips.</text>
+  <text x="54" y="274" fill="#94a3b8" font-family="monospace" font-size="13.5"></text>
+  <text x="54" y="308" fill="#7a766a" font-family="monospace" font-size="12">stack: TypeScript, WebGPU, React, Client RAG</text>
+  <rect x="36" y="346" width="170" height="72" rx="6" fill="#141418" stroke="#23232b"/>
+  <text x="52" y="372" fill="#7a766a" font-family="monospace" font-size="11">STARS</text>
+  <text x="52" y="402" fill="#ebe6db" font-family="monospace" font-size="20" font-weight="bold">0 stars</text>
+  <rect x="222" y="346" width="170" height="72" rx="6" fill="#141418" stroke="#23232b"/>
+  <text x="238" y="372" fill="#7a766a" font-family="monospace" font-size="11">COMMITS</text>
+  <text x="238" y="402" fill="#ebe6db" font-family="monospace" font-size="20" font-weight="bold">1</text>
+  <rect x="408" y="346" width="170" height="72" rx="6" fill="#141418" stroke="#23232b"/>
+  <text x="424" y="372" fill="#7a766a" font-family="monospace" font-size="11">FILES</text>
+  <text x="424" y="402" fill="#ebe6db" font-family="monospace" font-size="20" font-weight="bold">8</text>
+  <rect x="594" y="346" width="170" height="72" rx="6" fill="#141418" stroke="#23232b"/>
+  <text x="610" y="372" fill="#7a766a" font-family="monospace" font-size="11">PUSHED</text>
+  <text x="610" y="402" fill="#34d399" font-family="monospace" font-size="17" font-weight="bold">2026-07-10</text>
+</svg>

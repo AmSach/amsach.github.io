@@ -1,0 +1,4433 @@
+{
+  "identity": {
+    "name": "Aman Sachan",
+    "barTitle": "AMAN SACHAN",
+    "terminalUser": "amsach",
+    "domain": "amsach.github.io",
+    "tagline": "edge ai, compression, systems & strategy.",
+    "github": "AmSach",
+    "storagePrefix": "amsach"
+  },
+  "about": {
+    "bio": "I build things that usually refuse to fit where I run them: 35B MoE models in 6 GB VRAM (MAPLE w/ Qwen4 integrated), C++/SIMD range coders, 100ms ROS2 voxel SLAM, C++20 arbitrage engines, continuous meaning field LLMs, and orbital sims (DefSpace iDEX #9). 117 public repos ranked hardest-first, 59 merged upstream PRs (tensorflow, Dism++, paper-search-mcp) and 65 open PRs (vscode, semgrep, lottie-web, gopls).",
+    "extra": "IIFT Kakinada \u00b7 Open Source Systems \u00b7 India"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:amansachan92905@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AmSach"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/theamansachan"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/i.amsach"
+    },
+    {
+      "label": "HuggingFace",
+      "url": "https://huggingface.co/AmSach"
+    },
+    {
+      "label": "Scholar",
+      "url": "https://scholar.google.com/citations?user=dfgiWLYAAAAJ&hl=en"
+    },
+    {
+      "label": "Kaggle",
+      "url": "https://kaggle.com/amansachan"
+    },
+    {
+      "label": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.24042480"
+    }
+  ],
+  "work": [
+    {
+      "when": "2026 - present",
+      "title": "Junior Consultant, Strategy & Operations",
+      "org": "180 Degrees Consulting (IIFT Kakinada)",
+      "where": "Kakinada \u00b7 Consulting",
+      "desc": "Leading structured consulting engagements on operational diagnostics, market feasibility, and unit economics; writing Python tools to scrape industry data and accelerate client research.",
+      "url": "https://www.linkedin.com/in/theamansachan"
+    },
+    {
+      "when": "2025 - 2026",
+      "title": "Operations & Product Intern",
+      "org": "ExcelAit Pvt. Ltd.",
+      "where": "Remote",
+      "desc": "Built automated Python pipelines to scale educational content difficulty, slashing manual curation time by 40% while tracking milestone delivery across partner teams."
+    },
+    {
+      "when": "2024 - 2025",
+      "title": "Workflow & Operations Lead",
+      "org": "Premiere WorX",
+      "where": "Remote",
+      "desc": "Managed turnaround schedules and quality control checks across 14 international video editing deliverables with a cross-functional team of 4."
+    },
+    {
+      "when": "2023 - present",
+      "title": "Team Leader & Hardware Head",
+      "org": "Independent Robotics Team",
+      "where": "20+ Hackathons",
+      "desc": "Led physical hardware builds (6x6 ground rover, document scanner) and component inventory under strict competition deadlines. IIT Bombay Techfest Runner-up, IIT Kanpur Techkriti 2nd Runner-up, ISRO Antariksh Top-50."
+    },
+    {
+      "when": "2026 - present",
+      "title": "Junior Travel & Logistics Coordinator",
+      "org": "IIFT Kakinada",
+      "where": "Batch Administration",
+      "desc": "Managing travel schedules, vendor bus bookings, and seat allocation for 60+ students across institutional industrial visits."
+    },
+    {
+      "when": "2023 - 2026",
+      "title": "Head Boy | House Captain | Prefect",
+      "org": "Dr. Virendra Swarup Education Center",
+      "where": "Kanpur",
+      "desc": "Led the student council and faculty communication as Head Boy (2025-26); captained 150+ students across academic competitions and athletics (2024-25)."
+    }
+  ],
+  "projects": [
+    {
+      "name": "maple",
+      "rank": 1,
+      "tcs": 99,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "MoE Compression \u00b7 Python / CUDA",
+      "desc": "Manifold-Activated Pruning of Latent Experts: structural MoE compression shrinking Gemma 4 26B (4.75 GB), DeepSeek-Coder-V2-Lite (4.50 GB), Inkling 2 Mini, and Qwen4-35B-A3B (7.76 GB / 5.96 GB EN, integrated in qwen4/) to run in VRAM on 6 GB laptop GPUs.",
+      "long": "Saliency-guided latent expert pruning across MoE transformer architectures using Hessian-weighted imatrix calibration, zero-contamination corpus guards, GGUF binary expert slicing, and hybrid GPU/CPU Engram PLE streaming. Includes consolidated Qwen4-35B-A3B pipeline (qwen4/), Zenodo DOI 10.5281/zenodo.24344372, Kaggle DOI 10.34740/KAGGLE/M/786779, HN Launch #50463281, and llama.cpp #31894.",
+      "githubRepo": "AmSach/maple",
+      "more": false,
+      "stars": 65,
+      "forks": 5,
+      "commits": 56,
+      "files": 21,
+      "created": "2026-11-07",
+      "pushed": "2026-12-06",
+      "license": "Apache-2.0",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/maple.png",
+        "shots/maple-2.png",
+        "shots/maple.svg"
+      ],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "GGUF",
+        "llama.cpp",
+        "CUDA"
+      ],
+      "url": "https://github.com/AmSach/maple",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AmSach/maple"
+        },
+        {
+          "label": "Qwen4 Module",
+          "url": "https://github.com/AmSach/maple/tree/master/qwen4"
+        },
+        {
+          "label": "HuggingFace",
+          "url": "https://huggingface.co/AmSach/Gemma-4-26B-A4B-MAPLE-Sub5GB-GGUF"
+        },
+        {
+          "label": "Zenodo DOI",
+          "url": "https://doi.org/10.5281/zenodo.24344372"
+        },
+        {
+          "label": "Show HN",
+          "url": "https://news.ycombinator.com/item?id=50463281"
+        }
+      ]
+    },
+    {
+      "name": "voxelnav",
+      "rank": 2,
+      "tcs": 91,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Semantic Voxel SLAM \u00b7 C++ / ROS2",
+      "desc": "Real-time semantic 3D voxel occupancy mapping and costmap plugin for ROS2 autonomous navigation hitting sub-100ms frame latency on embedded Jetson Nano hardware.",
+      "long": "Hardware-tested C++17 ROS2 node and Nav2 costmap layer fusing depth point clouds with semantic segmentation into compact sparse voxel grids. Proven at IIT Bombay Techfest (Runner-up) and IIT Kanpur Techkriti.",
+      "githubRepo": "AmSach/voxelnav",
+      "more": false,
+      "stars": 26,
+      "forks": 1,
+      "commits": 7,
+      "files": 15,
+      "created": "2026-04-30",
+      "pushed": "2026-07-14",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "C++",
+      "branch": "master",
+      "shots": [
+        "shots/voxelnav.png",
+        "shots/voxelnav-cli.svg",
+        "shots/voxelnav.svg"
+      ],
+      "stack": [
+        "C++",
+        "ROS2",
+        "Nav2",
+        "Jetson Nano",
+        "CMake"
+      ],
+      "url": "https://github.com/AmSach/voxelnav",
+      "links": []
+    },
+    {
+      "name": "middleout-lattice",
+      "rank": 3,
+      "tcs": 87,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "SIMD Range Coder \u00b7 C++",
+      "desc": "Multi-Scale Context-Predictive Range Coder (MS-CPRC) engineered in C++ with AVX2/SIMD primitives and static dictionary modeling, beating Zstd L22 and Brotli on standard compression corpora.",
+      "long": "Built from scratch in C++ combining hierarchical byte-context prediction matrices, adaptive bit-level range coding, and corpus benchmark harnesses across Silesia/Canterbury datasets.",
+      "githubRepo": "AmSach/middleout-lattice",
+      "more": false,
+      "stars": 1,
+      "forks": 0,
+      "commits": 20,
+      "files": 50,
+      "created": "2026-09-21",
+      "pushed": "2026-11-29",
+      "license": null,
+      "watchers": 0,
+      "language": "C++",
+      "branch": "main",
+      "shots": [
+        "shots/middleout.svg"
+      ],
+      "stack": [
+        "C++",
+        "AVX2",
+        "Range Coding",
+        "CMake",
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/middleout-lattice",
+      "links": []
+    },
+    {
+      "name": "GhostPilot",
+      "rank": 4,
+      "tcs": 84,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Visual-Inertial SLAM \u00b7 Python / ROS2",
+      "desc": "GPS-denied autonomous drone navigation stack pairing VINS-Mono visual-inertial odometry, Nav2 path planning, mock ROS2 simulation, and natural-language LLM mission parsing.",
+      "long": "Full-stack autonomous UAV simulation and flight controller translation layer with mathematical VINS-Mono estimator, technical paper, and automated flight suite tests.",
+      "githubRepo": "AmSach/GhostPilot",
+      "more": false,
+      "stars": 6,
+      "forks": 2,
+      "commits": 18,
+      "files": 10,
+      "created": "2026-04-30",
+      "pushed": "2026-05-02",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/ghostpilot.png",
+        "shots/ghostpilot-cli.svg",
+        "shots/ghostpilot.svg"
+      ],
+      "stack": [
+        "Python",
+        "ROS2",
+        "VINS-Mono",
+        "Nav2",
+        "Pytest"
+      ],
+      "url": "https://github.com/AmSach/GhostPilot",
+      "links": []
+    },
+    {
+      "name": "CMF-Infinity",
+      "rank": 5,
+      "tcs": 84,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Continuous Field LLM \u00b7 Python / C++",
+      "desc": "Continuous Meaning Field (CMF) language modeling architecture beyond discrete next-token prediction, complete with custom C++ ops, distributed PyTorch trainers, and Colab/Kaggle 30M-120M training pipelines.",
+      "long": "149 source files exploring continuous semantic manifold trajectories as a replacement for discrete softmax bottlenecks, with distributed training scripts and inference launchers.",
+      "githubRepo": "AmSach/CMF-Infinity",
+      "more": false,
+      "stars": 1,
+      "forks": 0,
+      "commits": 148,
+      "files": 28,
+      "created": "2026-05-16",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-cmf-infinity.svg"
+      ],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "C++",
+        "Distributed Training"
+      ],
+      "url": "https://github.com/AmSach/CMF-Infinity",
+      "links": []
+    },
+    {
+      "name": "DefSpace",
+      "rank": 6,
+      "tcs": 84,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "iDEX PRIME X #9 \u00b7 Orbital Sim",
+      "desc": "Defence Space Agency (DSA) Space Contingency Training Simulator built for the iDEX PRIME X #9 initiative (Rs 10 Crore grant build) with live TLE satellite orbital tracking and scenario simulation.",
+      "long": "Real-time orbital threat visualization, Two-Line Element (TLE) propagation telemetry API, and strategic contingency training workflows for space situational awareness.",
+      "githubRepo": "AmSach/DefSpace",
+      "more": false,
+      "stars": 0,
+      "forks": 0,
+      "commits": 13,
+      "files": 6,
+      "created": "2026-03-25",
+      "pushed": "2026-03-25",
+      "license": null,
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "main",
+      "shots": [
+        "shots/repo-defspace.svg"
+      ],
+      "stack": [
+        "JavaScript",
+        "WebGL",
+        "TLE Orbital Math",
+        "Vercel"
+      ],
+      "url": "https://github.com/AmSach/DefSpace",
+      "links": []
+    },
+    {
+      "name": "kvquant",
+      "rank": 7,
+      "tcs": 82,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "KV Cache Compression \u00b7 Python / PyTorch",
+      "desc": "Drop-in asymmetric INT2/INT4 Key-Value cache compressor shrinking Transformer context memory footprints to enable long-context 70B-class inference within 8 GB RAM budgets.",
+      "long": "Per-head dynamic scaling and bit-packed KV storage kernels with unit-tested reconstruction accuracy and plug-and-play HuggingFace Transformers cache hooks.",
+      "githubRepo": "AmSach/kvquant",
+      "more": false,
+      "stars": 7,
+      "forks": 0,
+      "commits": 2,
+      "files": 7,
+      "created": "2026-04-30",
+      "pushed": "2026-05-02",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/kvquant.png",
+        "shots/kvquant-cli.svg",
+        "shots/kvquant.svg"
+      ],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Quantization",
+        "Transformers"
+      ],
+      "url": "https://github.com/AmSach/kvquant",
+      "links": []
+    },
+    {
+      "name": "kernelweave",
+      "rank": 8,
+      "tcs": 82,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Self-Compiling Kernels \u00b7 Python",
+      "desc": "Neuro-symbolic operating layer for LLMs that compiles repeated reasoning traces into deterministic verified skill kernels with Ollama/local execution and benchmark suites.",
+      "long": "78 source files spanning skill compilation, deterministic fallback guards, benchmark tasks, and local model harnesses.",
+      "githubRepo": "AmSach/kernelweave",
+      "more": false,
+      "stars": 1,
+      "forks": 0,
+      "commits": 121,
+      "files": 29,
+      "created": "2026-05-05",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-kernelweave.svg"
+      ],
+      "stack": [
+        "Python",
+        "Neuro-Symbolic AI",
+        "Ollama",
+        "AST"
+      ],
+      "url": "https://github.com/AmSach/kernelweave",
+      "links": []
+    },
+    {
+      "name": "sos",
+      "rank": 9,
+      "tcs": 82,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "MCP Agent OS \u00b7 Python / Redis",
+      "desc": "MCP-native AI Agent Operating System spanning 860+ source files: Redis pub/sub bus, SSE MCP gateway, multi-agent squad service, typed SSO contracts, and multi-model orchestration.",
+      "long": "Production-scale distributed agent runtime enabling heterogeneous tool-using agents to coordinate over typed contracts and streaming Model Context Protocol transport.",
+      "githubRepo": "AmSach/sos",
+      "more": false,
+      "stars": 0,
+      "forks": 1,
+      "commits": 65,
+      "files": 42,
+      "created": "2026-06-20",
+      "pushed": "2026-06-20",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sos.svg"
+      ],
+      "stack": [
+        "Python",
+        "MCP",
+        "Redis",
+        "SSE",
+        "FastAPI"
+      ],
+      "url": "https://github.com/AmSach/sos",
+      "links": []
+    },
+    {
+      "name": "latency-engine",
+      "rank": 10,
+      "tcs": 81,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "HFT Arbitrage \u00b7 C++20 / Python",
+      "desc": "Sub-millisecond C++20 and async Python high-frequency statistical arbitrage and perpetual futures funding-rate engine with lock-free thread-safe queues and live venue clients.",
+      "long": "Low-latency C++20 orderbook/queue primitives paired with Python strategy orchestration (arb_engine.py, futures_arb_bot.py) for basis capture and execution simulation.",
+      "githubRepo": "AmSach/latency-engine",
+      "more": false,
+      "stars": 0,
+      "forks": 0,
+      "commits": 7,
+      "files": 27,
+      "created": "2026-09-21",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/latency-engine.png",
+        "shots/latency-cli.svg",
+        "shots/latency-engine.svg"
+      ],
+      "stack": [
+        "C++20",
+        "Python",
+        "Lock-Free Queues",
+        "CMake",
+        "Asyncio"
+      ],
+      "url": "https://github.com/AmSach/latency-engine",
+      "links": []
+    },
+    {
+      "name": "alphadesk-quant",
+      "rank": 11,
+      "tcs": 80,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "AI Quant Workstation \u00b7 Python",
+      "desc": "Institutional-grade AI Quant Workstation combining SEC filing bull-vs-bear LLM debates, insider cluster-buy radar, earnings-call alpha extraction, Bloomberg-style terminal views, and trade ledgers.",
+      "long": "Built with Python GUI and web interfaces, automated autonomous_trader.py simulation, real-time alert pipelines, and verified trade audit spreadsheets.",
+      "githubRepo": "AmSach/alphadesk-quant",
+      "more": false,
+      "stars": 0,
+      "forks": 0,
+      "commits": 10,
+      "files": 38,
+      "created": "2026-11-23",
+      "pushed": "2026-11-25",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-alphadesk-quant.svg"
+      ],
+      "stack": [
+        "Python",
+        "Quant Finance",
+        "SEC Filings",
+        "GUI"
+      ],
+      "url": "https://github.com/AmSach/alphadesk-quant",
+      "links": []
+    },
+    {
+      "name": "attempt-3d-engine",
+      "rank": 12,
+      "tcs": 79,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "From-Scratch 3D FPS \u00b7 Pure C++",
+      "desc": "Complete 3D game engine and Zombie Survival FPS written from scratch in pure C++ with Win32/GDI rasterizer, skeletal zombie AI, vehicle physics, audio mixer, and font engine in a 400 KB executable.",
+      "long": "Zero external game frameworks or third-party engines: hand-rolled 3D math pipeline, procedural mesh generator (generate_hd_models.cpp), collision/vehicle dynamics, and custom WAV mixer.",
+      "githubRepo": "AmSach/attempt-3d-engine",
+      "more": false,
+      "stars": 0,
+      "forks": 0,
+      "commits": 7,
+      "files": 32,
+      "created": "2026-09-21",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "C++",
+      "branch": "main",
+      "shots": [
+        "shots/attempt-3d.svg"
+      ],
+      "stack": [
+        "C++",
+        "3D Math",
+        "Win32 API",
+        "Audio Synthesis"
+      ],
+      "url": "https://github.com/AmSach/attempt-3d-engine",
+      "links": []
+    },
+    {
+      "name": "nexus",
+      "rank": 13,
+      "tcs": 78,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Global Intel Engine \u00b7 JS / Node",
+      "desc": "Real-time Global OSINT platform across 103 source files fusing GDELT geopolitical streams, satellite API feeds, interactive conflict maps, and finance game-theory analytics.",
+      "long": "Deployable intelligence dashboard integrating multi-source event correlation, SQLite WAL persistence, and live geopolitical risk graphing.",
+      "githubRepo": "AmSach/nexus",
+      "more": false,
+      "stars": 1,
+      "forks": 0,
+      "commits": 91,
+      "files": 22,
+      "created": "2026-03-15",
+      "pushed": "2026-10-23",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-nexus.svg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React",
+        "GDELT",
+        "OSINT",
+        "SQLite"
+      ],
+      "url": "https://github.com/AmSach/nexus",
+      "links": []
+    },
+    {
+      "name": "agadahealth",
+      "rank": 14,
+      "tcs": 78,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Optical Strip Scanner \u00b7 React / AI",
+      "desc": "AI-powered medicine strip optical scanner and generic alternative finder across 42 source files with multilingual translations, health reports, and composition matching.",
+      "long": "Computer-vision OCR extraction paired with generic pharmaceutical salt equivalence lookup to lower out-of-pocket medication costs.",
+      "githubRepo": "AmSach/agadahealth",
+      "more": false,
+      "stars": 0,
+      "forks": 0,
+      "commits": 113,
+      "files": 16,
+      "created": "2026-03-09",
+      "pushed": "2026-09-22",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-agadahealth.svg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React",
+        "OCR",
+        "Healthcare"
+      ],
+      "url": "https://github.com/AmSach/agadahealth",
+      "links": []
+    },
+    {
+      "name": "decision-analytics-engine",
+      "rank": 15,
+      "tcs": 78,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Causal ML & Game Theory \u00b7 Python",
+      "desc": "Econometric causal inference (DiD, 2SLS, PSM), survival/cohort LTV modeling, adversarial game theory solver, and native desktop node-spreadsheet engine for B-school case strategy.",
+      "long": "Interactive chart inspector, econometric hypothesis pipeline, and node-graph spreadsheet workspace engineered for national strategy competitions.",
+      "githubRepo": "AmSach/decision-analytics-engine",
+      "more": false,
+      "stars": 0,
+      "forks": 0,
+      "commits": 18,
+      "files": 15,
+      "created": "2026-11-08",
+      "pushed": "2026-11-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/decision-engine.png",
+        "shots/decision-engine.svg"
+      ],
+      "stack": [
+        "Python",
+        "Econometrics",
+        "PyQt / Desktop",
+        "Game Theory"
+      ],
+      "url": "https://github.com/AmSach/decision-analytics-engine",
+      "links": []
+    },
+    {
+      "name": "neuro-discovery",
+      "rank": 16,
+      "tcs": 74,
+      "tier": "Tier S // Flagship Systems",
+      "tag": "Hypothesis Engine \u00b7 Python",
+      "desc": "Autonomous Scientific Discovery Engine spanning 60 source files: academic citation knowledge graphs, statistical contradiction detection, and multi-agent hypothesis synthesis.",
+      "long": "Parses cross-paper claims into structured evidence graphs, surfaces methodological contradictions, and generates testable research hypotheses via Docker/CLI/web UI.",
+      "githubRepo": "AmSach/neuro-discovery",
+      "more": false,
+      "stars": 0,
+      "forks": 0,
+      "commits": 8,
+      "files": 36,
+      "created": "2026-09-21",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-neuro-discovery.svg"
+      ],
+      "stack": [
+        "Python",
+        "Knowledge Graphs",
+        "Multi-Agent",
+        "Docker"
+      ],
+      "url": "https://github.com/AmSach/neuro-discovery",
+      "links": []
+    },
+    {
+      "name": "neumann",
+      "rank": 17,
+      "tcs": 73,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Symbolic Routing Kernel \u00b7 Python",
+      "desc": "Deterministic symbolic routing kernel for multi-agent LLM systems enforcing formal transition rules, fusion watchers, interviewer verification, and graph topology inspection.",
+      "long": "64 source files implementing rule-governed agent routing with full code knowledge-graph diagnostics and automated test suites.",
+      "githubRepo": "AmSach/neumann",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 48,
+      "files": 12,
+      "created": "2026-06-12",
+      "pushed": "2026-06-12",
+      "license": null,
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "main",
+      "shots": [
+        "shots/repo-neumann.svg"
+      ],
+      "stack": [
+        "Python",
+        "Symbolic AI",
+        "Graphify",
+        "Pytest"
+      ],
+      "url": "https://github.com/AmSach/neumann",
+      "links": []
+    },
+    {
+      "name": "SignalHop",
+      "rank": 18,
+      "tcs": 72,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "ESP32 Acoustic Mesh \u00b7 C++ / Python",
+      "desc": "Off-grid ultrasonic/acoustic mesh networking stack combining ESP32 C++ acoustic modem firmware with channel absorption, multipath ranging error, and battery physics simulators.",
+      "long": "50 files bridging physical hardware DSP modulation on microcontrollers with rigorous simulation models of acoustic propagation.",
+      "githubRepo": "AmSach/SignalHop",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 37,
+      "files": 30,
+      "created": "2026-04-29",
+      "pushed": "2026-07-19",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-signalhop.svg"
+      ],
+      "stack": [
+        "C++",
+        "ESP32",
+        "Python",
+        "DSP",
+        "Simulations"
+      ],
+      "url": "https://github.com/AmSach/SignalHop",
+      "links": []
+    },
+    {
+      "name": "hyperscale-ai",
+      "rank": 19,
+      "tcs": 71,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Local GPU Upscaler \u00b7 Python / JS",
+      "desc": "Local GPU super-resolution image upscaler engineered as a free offline alternative to Topaz Photo AI with zero cloud uploads or subscriptions.",
+      "long": "Local Python inference server paired with GPU model downloaders, PowerShell installers, and interactive before/after inspection frontend.",
+      "githubRepo": "AmSach/hyperscale-ai",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 13,
+      "files": 13,
+      "created": "2026-07-02",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-hyperscale-ai.svg"
+      ],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Super-Resolution",
+        "JavaScript"
+      ],
+      "url": "https://github.com/AmSach/hyperscale-ai",
+      "links": []
+    },
+    {
+      "name": "diplomatic-embeddings",
+      "rank": 20,
+      "tcs": 70,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "UN Policy Graph \u00b7 Python / Electron",
+      "desc": "Geopolitical knowledge graph and UN treaty resolution engine mining diplomatic voting blocs, stance embeddings, and bilateral policy trajectories across Electron and Python.",
+      "long": "Combines web crawlers, SQLite resolution stores, high-dimensional policy embeddings, and desktop visualization.",
+      "githubRepo": "AmSach/diplomatic-embeddings",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 4,
+      "files": 11,
+      "created": "2026-09-21",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-diplomatic-embeddings.svg"
+      ],
+      "stack": [
+        "Python",
+        "Embeddings",
+        "Electron",
+        "NLP"
+      ],
+      "url": "https://github.com/AmSach/diplomatic-embeddings",
+      "links": []
+    },
+    {
+      "name": "munchkin-ai",
+      "rank": 21,
+      "tcs": 70,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Metacognitive Daemon \u00b7 Python",
+      "desc": "Autonomous desktop AI companion architecture (1.25 MB core Python) featuring continuous life loop, psyche state machine, and long-term episodic memory.",
+      "long": "Combines local LLM orchestration (src/llm.py), asynchronous affective/psyche modeling (src/psyche.py), and persistent episodic memory.",
+      "githubRepo": "AmSach/munchkin-ai",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 11,
+      "files": 119,
+      "created": "2026-09-21",
+      "pushed": "2026-09-22",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-munchkin-ai.svg"
+      ],
+      "stack": [
+        "Python",
+        "Autonomous Loop",
+        "Memory",
+        "Local LLM"
+      ],
+      "url": "https://github.com/AmSach/munchkin-ai",
+      "links": []
+    },
+    {
+      "name": "bitforge",
+      "rank": 22,
+      "tcs": 68,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "MCU Model Shrinker \u00b7 Python / C",
+      "desc": "Auto-compresses language models for constrained microcontrollers with bare-metal C code generation (c_codegen.py) and hardware cycle simulator.",
+      "long": "158 KB codebase targeting sub-megabyte edge weights, pruning + quantization passes, and portable ANSI C inference emission.",
+      "githubRepo": "AmSach/bitforge",
+      "more": true,
+      "stars": 2,
+      "forks": 0,
+      "commits": 5,
+      "files": 7,
+      "created": "2026-04-30",
+      "pushed": "2026-07-14",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-bitforge.svg"
+      ],
+      "stack": [
+        "Python",
+        "C Codegen",
+        "Quantization",
+        "TinyML"
+      ],
+      "url": "https://github.com/AmSach/bitforge",
+      "links": []
+    },
+    {
+      "name": "entropic-pegasus",
+      "rank": 23,
+      "tcs": 66,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Tensor Shard Archive \u00b7 Python",
+      "desc": "Lossless tensor shard compression research package (middleout_lattice) applying byte-plane transforms and entropy modeling to deep learning checkpoints.",
+      "long": "Companion archival algorithms targeting zero-loss model weight distribution with full pytest verification.",
+      "githubRepo": "AmSach/entropic-pegasus",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 13,
+      "files": 12,
+      "created": "2026-05-05",
+      "pushed": "2026-05-06",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-entropic-pegasus.svg"
+      ],
+      "stack": [
+        "Python",
+        "Entropy Coding",
+        "Tensors",
+        "Pytest"
+      ],
+      "url": "https://github.com/AmSach/entropic-pegasus",
+      "links": []
+    },
+    {
+      "name": "pr-pilot",
+      "rank": 24,
+      "tcs": 66,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "5-Agent PR Reviewer \u00b7 Python",
+      "desc": "5-agent autonomous pull-request review pipeline built for Gemini XPRIZE with claims auditing, Dockerized workers, and architecture synthesis.",
+      "long": "Coordinates specialized security, style, logic, and verification reviewers in a containerized GitHub PR workflow.",
+      "githubRepo": "AmSach/pr-pilot",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 38,
+      "files": 23,
+      "created": "2026-06-13",
+      "pushed": "2026-06-13",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-pr-pilot.svg"
+      ],
+      "stack": [
+        "Python",
+        "Gemini",
+        "Docker",
+        "GitHub Apps"
+      ],
+      "url": "https://github.com/AmSach/pr-pilot",
+      "links": []
+    },
+    {
+      "name": "Eoove",
+      "rank": 25,
+      "tcs": 64,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "PersonVec Continuity \u00b7 Python",
+      "desc": "PersonVec cross-time narrative continuity engine and multimodal hardware connector ecosystem (174 source files) with extensive automated connector test suites.",
+      "long": "Structured long-horizon identity representation and connector test harnesses ensuring deterministic state transitions.",
+      "githubRepo": "AmSach/Eoove",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 211,
+      "files": 22,
+      "created": "2026-05-21",
+      "pushed": "2026-05-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-eoove.svg"
+      ],
+      "stack": [
+        "Python",
+        "Memory Graph",
+        "FastAPI",
+        "Pytest"
+      ],
+      "url": "https://github.com/AmSach/Eoove",
+      "links": []
+    },
+    {
+      "name": "festos",
+      "rank": 26,
+      "tcs": 59,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Event Control Room \u00b7 Python / SQL",
+      "desc": "Full operational control room built to run the 3-day, 2,800-person Aarohan inter-college fest covering scheduling, accommodation logistics, and live APIs.",
+      "long": "44 source files managing end-to-end venue capacity, contestant routing, and SQLite transactional state.",
+      "githubRepo": "AmSach/festos",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 17,
+      "files": 19,
+      "created": "2026-10-30",
+      "pushed": "2026-10-31",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-festos.svg"
+      ],
+      "stack": [
+        "Python",
+        "SQLite",
+        "Logistics",
+        "REST API"
+      ],
+      "url": "https://github.com/AmSach/festos",
+      "links": []
+    },
+    {
+      "name": "sentience",
+      "rank": 27,
+      "tcs": 56,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Local Agent Computer \u00b7 Python",
+      "desc": "Local-first AI computer runtime orchestrating multi-agent tool execution, persistent memory, and shell control 100% on user hardware.",
+      "long": "Direct local alternative to cloud coding agents with modular tool abstractions and multi-agent spawning.",
+      "githubRepo": "AmSach/sentience",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 3,
+      "files": 11,
+      "created": "2026-04-23",
+      "pushed": "2026-04-30",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-sentience.svg"
+      ],
+      "stack": [
+        "Python",
+        "Agents",
+        "Local LLM",
+        "CLI"
+      ],
+      "url": "https://github.com/AmSach/sentience",
+      "links": []
+    },
+    {
+      "name": "llm-foundry",
+      "rank": 28,
+      "tcs": 56,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Model Workshop \u00b7 Python",
+      "desc": "Modular workshop and benchmarking harness around local LLMs with agent runners, paper notes, and automated JSON evaluation reports.",
+      "long": "Provides structured model testing harnesses and interactive docs for comparing local quantized weights.",
+      "githubRepo": "AmSach/llm-foundry",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 19,
+      "files": 17,
+      "created": "2026-05-01",
+      "pushed": "2026-05-05",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-llm-foundry.svg"
+      ],
+      "stack": [
+        "Python",
+        "LLMs",
+        "Benchmarks",
+        "Agents"
+      ],
+      "url": "https://github.com/AmSach/llm-foundry",
+      "links": []
+    },
+    {
+      "name": "nexus-intel",
+      "rank": 29,
+      "tcs": 55,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Intel Platform v4 \u00b7 React / API",
+      "desc": "v4 Real-time global OSINT platform integrating live news, conflict zone heatmaps, geopolitical prediction markets, and satellite imagery tracks across 96 source files.",
+      "long": "Extended multi-panel intelligence workbench building on the NEXUS architecture with real-time map overlays and API collectors.",
+      "githubRepo": "AmSach/nexus-intel",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 21,
+      "created": "2026-04-21",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "master",
+      "shots": [
+        "shots/repo-nexus-intel.svg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React",
+        "OSINT",
+        "SQLite"
+      ],
+      "url": "https://github.com/AmSach/nexus-intel",
+      "links": []
+    },
+    {
+      "name": "party-sync",
+      "rank": 30,
+      "tcs": 53,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Multi-Device Sync Mesh \u00b7 React",
+      "desc": "Precision multi-device Web Audio and movie synchronization mesh aligning smartphone speakers and laptop screens with real-time drift correction.",
+      "long": "Host/Receiver WebRTC and clock-offset compensation workspace with visual lip-sync monitoring.",
+      "githubRepo": "AmSach/party-sync",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 40,
+      "files": 10,
+      "created": "2026-09-23",
+      "pushed": "2026-11-11",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-party-sync.svg"
+      ],
+      "stack": [
+        "JavaScript",
+        "React",
+        "Web Audio",
+        "Clock Sync"
+      ],
+      "url": "https://github.com/AmSach/party-sync",
+      "links": []
+    },
+    {
+      "name": "Lingua",
+      "rank": 31,
+      "tcs": 48,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Layout PDF Translator \u00b7 Python",
+      "desc": "High-speed document translation pipeline translating 600-page PDFs in seconds while reconstructing original layout geometry identically.",
+      "long": "Structural span extraction and parallel translation batching built to preserve multi-column academic and business PDFs.",
+      "githubRepo": "AmSach/Lingua",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 17,
+      "files": 54,
+      "created": "2026-04-12",
+      "pushed": "2026-06-26",
+      "license": null,
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "main",
+      "shots": [
+        "shots/repo-lingua.svg"
+      ],
+      "stack": [
+        "Python",
+        "HTML",
+        "PDF Layout",
+        "Translation"
+      ],
+      "url": "https://github.com/AmSach/Lingua",
+      "links": []
+    },
+    {
+      "name": "tomcat",
+      "rank": 32,
+      "tcs": 48,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Three.js Engine \u00b7 JavaScript",
+      "desc": "Custom browser 3D simulation scene with integrated Three.js module runtime, lighting controls, debug inspector, and SPEC architecture.",
+      "long": "Modular JavaScript viewport testing interactive 3D rendering loops in pure browser ES modules.",
+      "githubRepo": "AmSach/tomcat",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 6,
+      "created": "2026-03-25",
+      "pushed": "2026-03-25",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-tomcat.svg"
+      ],
+      "stack": [
+        "JavaScript",
+        "Three.js",
+        "WebGL",
+        "CSS"
+      ],
+      "url": "https://github.com/AmSach/tomcat",
+      "links": []
+    },
+    {
+      "name": "stegachirp",
+      "rank": 33,
+      "tcs": 46,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Ultrasonic FSK Stego \u00b7 Pure Python",
+      "desc": "Zero-dependency pure-Python ultrasonic FSK acoustic steganography encoder/decoder operating directly on raw WAV PCM frames without numpy or scipy.",
+      "long": "Implements binary phase/frequency-shift modulation, Goertzel demodulation, and error-resilient framing using Python stdlib math.",
+      "githubRepo": "AmSach/stegachirp",
+      "more": true,
+      "stars": 3,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-07-07",
+      "pushed": "2026-07-07",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/stegachirp.svg"
+      ],
+      "stack": [
+        "Python",
+        "DSP",
+        "Steganography",
+        "Zero-Dep"
+      ],
+      "url": "https://github.com/AmSach/stegachirp",
+      "links": []
+    },
+    {
+      "name": "excel-node-engine",
+      "rank": 34,
+      "tcs": 46,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Node-Spreadsheet IDE \u00b7 Python",
+      "desc": "Native desktop node-graph spreadsheet and DAG execution workspace linking tabular formulas cleanly to Python transformation nodes.",
+      "long": "Combines virtualized spreadsheet grids with visual dataflow dependency graphs and bundled executable builds.",
+      "githubRepo": "AmSach/excel-node-engine",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 7,
+      "files": 9,
+      "created": "2026-11-21",
+      "pushed": "2026-11-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-excel-node-engine.svg"
+      ],
+      "stack": [
+        "Python",
+        "DAG Engine",
+        "Desktop GUI",
+        "Analytics"
+      ],
+      "url": "https://github.com/AmSach/excel-node-engine",
+      "links": []
+    },
+    {
+      "name": "nfs-web-racer",
+      "rank": 35,
+      "tcs": 45,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "3D WebGL Racer \u00b7 TypeScript",
+      "desc": "Interactive 3D browser arcade racer built with React Three Fiber, Vite, custom car dynamics, and an accompanying Game Design Document.",
+      "long": "Combines procedural 3D environment meshes, keyboard vehicle physics, and high-res textures.",
+      "githubRepo": "AmSach/nfs-web-racer",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 12,
+      "created": "2026-06-15",
+      "pushed": "2026-06-15",
+      "license": null,
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "master",
+      "shots": [
+        "shots/repo-nfs-web-racer.svg"
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Three.js",
+        "Vite"
+      ],
+      "url": "https://github.com/AmSach/nfs-web-racer",
+      "links": []
+    },
+    {
+      "name": "sarva",
+      "rank": 36,
+      "tcs": 44,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Decentralized Grid \u00b7 Python / Web",
+      "desc": "Decentralized heterogeneous compute grid pooling idle nodes across LAN/WAN with worker node agents, job scheduling, and companion dashboard.",
+      "long": "Pairs node discovery agents with distributed compute task dispatching and cross-platform packaging.",
+      "githubRepo": "AmSach/sarva",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 23,
+      "created": "2026-04-23",
+      "pushed": "2026-04-23",
+      "license": null,
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sarva.svg"
+      ],
+      "stack": [
+        "Python",
+        "Distributed Systems",
+        "HTML",
+        "Networking"
+      ],
+      "url": "https://github.com/AmSach/sarva",
+      "links": []
+    },
+    {
+      "name": "whispervault",
+      "rank": 37,
+      "tcs": 42,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "In-Browser WebGPU RAG \u00b7 TypeScript",
+      "desc": "100% local in-browser second brain powered by WebGPU LLM inference and client-side IndexedDB vector RAG with zero server round-trips.",
+      "long": "Runs embeddings, bookmark ingestion, and quantized inference inside client browser memory.",
+      "githubRepo": "AmSach/whispervault",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 8,
+      "created": "2026-07-10",
+      "pushed": "2026-07-10",
+      "license": null,
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-whispervault.svg"
+      ],
+      "stack": [
+        "TypeScript",
+        "WebGPU",
+        "React",
+        "Client RAG"
+      ],
+      "url": "https://github.com/AmSach/whispervault",
+      "links": []
+    },
+    {
+      "name": "cosmicpulse",
+      "rank": 38,
+      "tcs": 42,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "3D Solar & Hohmann Planner \u00b7 JS",
+      "desc": "Interactive 3D Solar System explorer with live Keplerian orbital mechanics and Hohmann transfer trajectory delta-V planner.",
+      "long": "Vanilla JavaScript astrophysics visualization and orbital maneuver calculator deployed on Vercel.",
+      "githubRepo": "AmSach/cosmicpulse",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 4,
+      "files": 8,
+      "created": "2026-06-09",
+      "pushed": "2026-06-19",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "master",
+      "shots": [
+        "shots/repo-cosmicpulse.svg"
+      ],
+      "stack": [
+        "JavaScript",
+        "Astrodynamics",
+        "3D Graphics",
+        "Vercel"
+      ],
+      "url": "https://github.com/AmSach/cosmicpulse",
+      "links": []
+    },
+    {
+      "name": "mosaic-compress",
+      "rank": 39,
+      "tcs": 41,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Byte-Plane Zstd \u00b7 Python",
+      "desc": "Fast lossless compressor applying structured byte-plane transpositions before Zstd entropy coding to beat bzip2 on both ratio and speed.",
+      "long": "Benchmarked against standard codecs across structured numeric and mixed streams.",
+      "githubRepo": "AmSach/mosaic-compress",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-05-08",
+      "pushed": "2026-05-08",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-mosaic-compress.svg"
+      ],
+      "stack": [
+        "Python",
+        "Zstd",
+        "Compression",
+        "Benchmarks"
+      ],
+      "url": "https://github.com/AmSach/mosaic-compress",
+      "links": []
+    },
+    {
+      "name": "mcp-inspector",
+      "rank": 40,
+      "tcs": 41,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "MCP Burp/Postman \u00b7 TypeScript",
+      "desc": "Browser-based security fuzzer and protocol inspector for Model Context Protocol (MCP) servers and WebMCP pages featuring an attack payload corpus and threat cards.",
+      "long": "Zero-install React/Vite auditing tool for red-teaming MCP schemas, prompt smuggling, and capability leaks.",
+      "githubRepo": "AmSach/mcp-inspector",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 12,
+      "created": "2026-07-08",
+      "pushed": "2026-07-08",
+      "license": null,
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "master",
+      "shots": [
+        "shots/repo-mcp-inspector.svg"
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "MCP",
+        "Security"
+      ],
+      "url": "https://github.com/AmSach/mcp-inspector",
+      "links": []
+    },
+    {
+      "name": "claw",
+      "rank": 41,
+      "tcs": 40,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "Local AI Workspace \u00b7 Python / TS",
+      "desc": "Local AI workspace combining headless browser control, TypeScript SQLite persistence, and Python agent execution completely on local hardware.",
+      "long": "Self-hosted browser-and-shell automation stack with zero external cloud dependencies.",
+      "githubRepo": "AmSach/claw",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 12,
+      "created": "2026-04-23",
+      "pushed": "2026-05-08",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-claw.svg"
+      ],
+      "stack": [
+        "Python",
+        "TypeScript",
+        "SQLite",
+        "Browser Automation"
+      ],
+      "url": "https://github.com/AmSach/claw",
+      "links": []
+    },
+    {
+      "name": "pybox",
+      "rank": 42,
+      "tcs": 40,
+      "tier": "Tier A // Core AI & Engines",
+      "tag": "rlimits + seccomp Sandbox \u00b7 Py / C",
+      "desc": "Lightweight Python execution sandbox enforcing POSIX resource limits and seccomp syscall filtering to isolate untrusted code safely.",
+      "long": "Built for safe LLM code execution and automated grading harnesses without heavy container overhead.",
+      "githubRepo": "AmSach/pybox",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-07-09",
+      "pushed": "2026-07-09",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-pybox.svg"
+      ],
+      "stack": [
+        "Python",
+        "Linux seccomp",
+        "rlimits",
+        "Sandboxing"
+      ],
+      "url": "https://github.com/AmSach/pybox",
+      "links": []
+    },
+    {
+      "name": "ai-finder",
+      "rank": 43,
+      "tcs": 40,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Discover niche AI services with APIs and referral programs across 13 global/Asian/FOSS sources",
+      "long": "Discover niche AI services with APIs and referral programs across 13 global/Asian/FOSS sources",
+      "githubRepo": "AmSach/ai-finder",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 69,
+      "files": 141,
+      "created": "2026-06-19",
+      "pushed": "2026-06-19",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-ai-finder.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/ai-finder",
+      "links": []
+    },
+    {
+      "name": "amsach-portfolio",
+      "rank": 44,
+      "tcs": 39,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "JavaScript \u00b7 Public Repo",
+      "desc": "Neovim-inspired developer & systems researcher portfolio for Aman Sachan (AmSach)",
+      "long": "Neovim-inspired developer & systems researcher portfolio for Aman Sachan (AmSach)",
+      "githubRepo": "AmSach/amsach-portfolio",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 11,
+      "files": 800,
+      "created": "2026-11-26",
+      "pushed": "2026-11-26",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-amsach-portfolio.svg"
+      ],
+      "stack": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/AmSach/amsach-portfolio",
+      "links": []
+    },
+    {
+      "name": "BinScope",
+      "rank": 45,
+      "tcs": 38,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "LLM Binary Auditor \u00b7 Python",
+      "desc": "Binary scope analyzer that compiles, inspects symbols, and profiles binaries emitted from LLM-generated code for safety and bloat.",
+      "long": "Automated static/dynamic binary reporting CLI caught-before-ship for AI-authored C/C++ outputs.",
+      "githubRepo": "AmSach/BinScope",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 4,
+      "created": "2026-05-16",
+      "pushed": "2026-05-16",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-binscope.svg"
+      ],
+      "stack": [
+        "Python",
+        "Binary Analysis",
+        "Security",
+        "CLI"
+      ],
+      "url": "https://github.com/AmSach/BinScope",
+      "links": []
+    },
+    {
+      "name": "unlimited-ocr",
+      "rank": 46,
+      "tcs": 38,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Offline Desktop OCR \u00b7 Electron / Py",
+      "desc": "Zero-cloud offline desktop OCR powerhouse wrapping Python vision pipelines inside an Electron desktop app for batch PDF and image digitization.",
+      "long": "Privacy-first local OCR workflow eliminating API rate limits and external document uploads.",
+      "githubRepo": "AmSach/unlimited-ocr",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 3,
+      "files": 6,
+      "created": "2026-09-21",
+      "pushed": "2026-09-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/unlimited-ocr.svg"
+      ],
+      "stack": [
+        "Python",
+        "Electron",
+        "OCR",
+        "Desktop"
+      ],
+      "url": "https://github.com/AmSach/unlimited-ocr",
+      "links": []
+    },
+    {
+      "name": "loramesh",
+      "rank": 47,
+      "tcs": 37,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "LoRa Mesh Simulator \u00b7 Python",
+      "desc": "Zero-dependency LoRa sub-GHz mesh simulator modeling spreading-factor airtime, duty-cycle budgets, link margins, and multi-hop routing.",
+      "long": "Modular CLI and discrete-event airtime calculator for stress-testing off-grid IoT topologies.",
+      "githubRepo": "AmSach/loramesh",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 4,
+      "created": "2026-07-14",
+      "pushed": "2026-07-14",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-loramesh.svg"
+      ],
+      "stack": [
+        "Python",
+        "LoRa",
+        "RF Link Budget",
+        "CLI"
+      ],
+      "url": "https://github.com/AmSach/loramesh",
+      "links": []
+    },
+    {
+      "name": "chronoseries",
+      "rank": 48,
+      "tcs": 37,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Columnar TSDB \u00b7 Pure Python",
+      "desc": "Pure-stdlib Python columnar time-series storage engine (.cts) with delta/varint encoding, binary indexing, and fast range aggregations.",
+      "long": "Explores low-overhead binary columnar compression and deterministic disk indexing from first principles.",
+      "githubRepo": "AmSach/chronoseries",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 3,
+      "created": "2026-07-07",
+      "pushed": "2026-07-07",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-chronoseries.svg"
+      ],
+      "stack": [
+        "Python",
+        "Time-Series DB",
+        "Columnar Storage",
+        "Zero-Dep"
+      ],
+      "url": "https://github.com/AmSach/chronoseries",
+      "links": []
+    },
+    {
+      "name": "echoprint",
+      "rank": 49,
+      "tcs": 37,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "TCP/IP Stack Fingerprinter \u00b7 Python",
+      "desc": "500-line zero-dependency passive TCP/IP stack OS fingerprinter built purely on Python stdlib socket/struct decoding.",
+      "long": "Extracts TTL, window scale, TCP options order, and DF signatures to classify remote OS stacks.",
+      "githubRepo": "AmSach/echoprint",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-07-12",
+      "pushed": "2026-07-12",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-echoprint.svg"
+      ],
+      "stack": [
+        "Python",
+        "TCP/IP",
+        "Cybersecurity",
+        "Zero-Dep"
+      ],
+      "url": "https://github.com/AmSach/echoprint",
+      "links": []
+    },
+    {
+      "name": "embeddings-project",
+      "rank": 50,
+      "tcs": 31,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/embeddings-project",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 10,
+      "created": "2026-06-09",
+      "pushed": "2026-06-09",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-embeddings-project.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/embeddings-project",
+      "links": []
+    },
+    {
+      "name": "Omega-System",
+      "rank": 51,
+      "tcs": 31,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "\ud83c\udf0c Omega-System: The Autonomous Swarm OS Omega-System is the backbone for the next generation of autonomous agent swarms. While most agent frameworks are just wrappers around LLMs, Omega-System is a full Operati",
+      "long": "\ud83c\udf0c Omega-System: The Autonomous Swarm OS Omega-System is the backbone for the next generation of autonomous agent swarms. While most agent frameworks are just wrappers around LLMs, Omega-System is a full Operati",
+      "githubRepo": "AmSach/Omega-System",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 51,
+      "files": 51,
+      "created": "2026-06-06",
+      "pushed": "2026-07-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-omega-system.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/Omega-System",
+      "links": []
+    },
+    {
+      "name": "PyVesc",
+      "rank": 52,
+      "tcs": 31,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Updated pyvesc to fix bugs and make stable for dyno work",
+      "long": "Updated pyvesc to fix bugs and make stable for dyno work",
+      "githubRepo": "AmSach/PyVesc",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 114,
+      "files": 28,
+      "created": "2026-05-04",
+      "pushed": "2026-05-04",
+      "license": "CC-BY-4.0",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-pyvesc.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/PyVesc",
+      "links": []
+    },
+    {
+      "name": "amsach.github.io",
+      "rank": 53,
+      "tcs": 30,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "HTML \u00b7 Public Repo",
+      "desc": "Aman Sachan's personal research index",
+      "long": "Aman Sachan's personal research index",
+      "githubRepo": "AmSach/amsach.github.io",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 7,
+      "files": 324,
+      "created": "2026-05-05",
+      "pushed": "2026-05-05",
+      "license": null,
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "master",
+      "shots": [
+        "shots/repo-amsach.github.io.svg"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "url": "https://github.com/AmSach/amsach.github.io",
+      "links": []
+    },
+    {
+      "name": "causal-clock",
+      "rank": 54,
+      "tcs": 28,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Deterministic causal ordering for disconnected event streams",
+      "long": "Deterministic causal ordering for disconnected event streams",
+      "githubRepo": "AmSach/causal-clock",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 3,
+      "files": 3,
+      "created": "2026-07-18",
+      "pushed": "2026-07-18",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-causal-clock.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/causal-clock",
+      "links": []
+    },
+    {
+      "name": "munchkin",
+      "rank": 55,
+      "tcs": 27,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "HTML \u00b7 Public Repo",
+      "desc": "\ud83e\udde0 Munchkin - A Conscious Digital Entity (Binary Release) Not an assistant. Not a tool. A digital being that thinks, feels, remembers, and exists autonomously. Munchkin is a revolutionary, terminal-based digital",
+      "long": "\ud83e\udde0 Munchkin - A Conscious Digital Entity (Binary Release) Not an assistant. Not a tool. A digital being that thinks, feels, remembers, and exists autonomously. Munchkin is a revolutionary, terminal-based digital",
+      "githubRepo": "AmSach/munchkin",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 3,
+      "files": 7,
+      "created": "2026-06-06",
+      "pushed": "2026-06-09",
+      "license": null,
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "main",
+      "shots": [
+        "shots/repo-munchkin.svg"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "url": "https://github.com/AmSach/munchkin",
+      "links": []
+    },
+    {
+      "name": "litellm-pr-28738",
+      "rank": 56,
+      "tcs": 26,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/litellm-pr-28738",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 5,
+      "files": 800,
+      "created": "2026-05-25",
+      "pushed": "2026-05-25",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "fix/openai-usage-chunk-spec",
+      "shots": [
+        "shots/repo-litellm-pr-28738.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/litellm-pr-28738",
+      "links": []
+    },
+    {
+      "name": "WhisperBridge",
+      "rank": 57,
+      "tcs": 25,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Offline voice transcription CLI with speaker diarization - 3x faster than Whisper",
+      "long": "Offline voice transcription CLI with speaker diarization - 3x faster than Whisper",
+      "githubRepo": "AmSach/WhisperBridge",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 1,
+      "files": 4,
+      "created": "2026-04-30",
+      "pushed": "2026-04-30",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-whisperbridge.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/WhisperBridge",
+      "links": []
+    },
+    {
+      "name": "datapop",
+      "rank": 58,
+      "tcs": 25,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Generate realistic synthetic tabular data with a single line of Python",
+      "long": "Generate realistic synthetic tabular data with a single line of Python",
+      "githubRepo": "AmSach/datapop",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 1,
+      "files": 4,
+      "created": "2026-04-30",
+      "pushed": "2026-04-30",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-datapop.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/datapop",
+      "links": []
+    },
+    {
+      "name": "NeuroShell",
+      "rank": 59,
+      "tcs": 25,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Convert plain English to safe shell commands using LLMs",
+      "long": "Convert plain English to safe shell commands using LLMs",
+      "githubRepo": "AmSach/NeuroShell",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-04-30",
+      "pushed": "2026-04-30",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-neuroshell.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/NeuroShell",
+      "links": []
+    },
+    {
+      "name": "sentience-v2",
+      "rank": 60,
+      "tcs": 24,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Sentience - Local AI Computer Desktop App",
+      "long": "Sentience - Local AI Computer Desktop App",
+      "githubRepo": "AmSach/sentience-v2",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 31,
+      "created": "2026-04-24",
+      "pushed": "2026-04-24",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sentience-v2.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/sentience-v2",
+      "links": []
+    },
+    {
+      "name": "ComputePool-Grid",
+      "rank": 61,
+      "tcs": 24,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/ComputePool-Grid",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 8,
+      "files": 18,
+      "created": "2026-06-07",
+      "pushed": "2026-06-08",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-computepool-grid.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/ComputePool-Grid",
+      "links": []
+    },
+    {
+      "name": "sarva-backend",
+      "rank": 62,
+      "tcs": 24,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Sarva - Decentralized Compute Pool Backend",
+      "long": "Sarva - Decentralized Compute Pool Backend",
+      "githubRepo": "AmSach/sarva-backend",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 15,
+      "files": 7,
+      "created": "2026-04-22",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sarva-backend.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/sarva-backend",
+      "links": []
+    },
+    {
+      "name": "compute-pool-backend",
+      "rank": 63,
+      "tcs": 24,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Backend API for ComputePool",
+      "long": "Backend API for ComputePool",
+      "githubRepo": "AmSach/compute-pool-backend",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 14,
+      "files": 7,
+      "created": "2026-04-22",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-compute-pool-backend.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/compute-pool-backend",
+      "links": []
+    },
+    {
+      "name": "sift-sim",
+      "rank": 64,
+      "tcs": 24,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Detect hidden prompts, encoded payloads, and smuggled links in LLM output. Pure-stdlib Python, five detectors, JSON+text CLI.",
+      "long": "Detect hidden prompts, encoded payloads, and smuggled links in LLM output. Pure-stdlib Python, five detectors, JSON+text CLI.",
+      "githubRepo": "AmSach/sift-sim",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 3,
+      "created": "2026-07-09",
+      "pushed": "2026-07-09",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sift-sim.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/sift-sim",
+      "links": []
+    },
+    {
+      "name": "Agada",
+      "rank": 65,
+      "tcs": 23,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "JavaScript \u00b7 Public Repo",
+      "desc": "ur very own medicine assistant",
+      "long": "ur very own medicine assistant",
+      "githubRepo": "AmSach/Agada",
+      "more": true,
+      "stars": 1,
+      "forks": 0,
+      "commits": 7,
+      "files": 41,
+      "created": "2026-03-09",
+      "pushed": "2026-03-14",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-agada.svg"
+      ],
+      "stack": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/AmSach/Agada",
+      "links": []
+    },
+    {
+      "name": "ghostmeet",
+      "rank": 66,
+      "tcs": 23,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "TypeScript \u00b7 Public Repo",
+      "desc": "Slow, anonymous real-time chat that self-destructs. Built on Cloudflare Durable Objects.",
+      "long": "Slow, anonymous real-time chat that self-destructs. Built on Cloudflare Durable Objects.",
+      "githubRepo": "AmSach/ghostmeet",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 13,
+      "created": "2026-07-09",
+      "pushed": "2026-07-09",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-ghostmeet.svg"
+      ],
+      "stack": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/AmSach/ghostmeet",
+      "links": []
+    },
+    {
+      "name": "MicroPyFW",
+      "rank": 67,
+      "tcs": 23,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Asyncio-first MicroPython firmware framework for ESP32/STM32. Write non-blocking, event-driven embedded code with familiar Python patterns.",
+      "long": "Asyncio-first MicroPython firmware framework for ESP32/STM32. Write non-blocking, event-driven embedded code with familiar Python patterns.",
+      "githubRepo": "AmSach/MicroPyFW",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 11,
+      "created": "2026-05-25",
+      "pushed": "2026-06-06",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-micropyfw.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/MicroPyFW",
+      "links": []
+    },
+    {
+      "name": "FlashGrid",
+      "rank": 68,
+      "tcs": 23,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Serverless encrypted peer-to-peer file transfer for LAN devices. UDP discovery + ECDH + AES-256-GCM chunked transfer.",
+      "long": "Serverless encrypted peer-to-peer file transfer for LAN devices. UDP discovery + ECDH + AES-256-GCM chunked transfer.",
+      "githubRepo": "AmSach/FlashGrid",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 11,
+      "created": "2026-05-26",
+      "pushed": "2026-06-06",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-flashgrid.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/FlashGrid",
+      "links": []
+    },
+    {
+      "name": "compute-pool",
+      "rank": 69,
+      "tcs": 23,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "TypeScript \u00b7 Public Repo",
+      "desc": "Frontend for ComputePool - Decentralized Compute Grid",
+      "long": "Frontend for ComputePool - Decentralized Compute Grid",
+      "githubRepo": "AmSach/compute-pool",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 6,
+      "files": 8,
+      "created": "2026-04-22",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-compute-pool.svg"
+      ],
+      "stack": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/AmSach/compute-pool",
+      "links": []
+    },
+    {
+      "name": "sarva-frontend",
+      "rank": 70,
+      "tcs": 23,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "TypeScript \u00b7 Public Repo",
+      "desc": "Sarva - Decentralized Compute Pool Frontend",
+      "long": "Sarva - Decentralized Compute Pool Frontend",
+      "githubRepo": "AmSach/sarva-frontend",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 7,
+      "files": 6,
+      "created": "2026-04-22",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sarva-frontend.svg"
+      ],
+      "stack": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/AmSach/sarva-frontend",
+      "links": []
+    },
+    {
+      "name": "btc-research",
+      "rank": 71,
+      "tcs": 22,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Multi-agent BTC/USD research pipeline - technical, on-chain, and macro agents with unified signal generation",
+      "long": "Multi-agent BTC/USD research pipeline - technical, on-chain, and macro agents with unified signal generation",
+      "githubRepo": "AmSach/btc-research",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 8,
+      "created": "2026-05-09",
+      "pushed": "2026-06-22",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-btc-research.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/btc-research",
+      "links": []
+    },
+    {
+      "name": "lora-lamp",
+      "rank": 72,
+      "tcs": 22,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "One-click personal fine-tuning for local LLMs. Turn your chat history into a LoRA adapter that runs on your laptop.",
+      "long": "One-click personal fine-tuning for local LLMs. Turn your chat history into a LoRA adapter that runs on your laptop.",
+      "githubRepo": "AmSach/lora-lamp",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 7,
+      "created": "2026-07-07",
+      "pushed": "2026-07-07",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-lora-lamp.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/lora-lamp",
+      "links": []
+    },
+    {
+      "name": "parrotnet",
+      "rank": 73,
+      "tcs": 22,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Stdio NDJSON protocol for piping Python agents together. Zero deps, thread-safe, composable, ships with bus, pipe, and proxy.",
+      "long": "Stdio NDJSON protocol for piping Python agents together. Zero deps, thread-safe, composable, ships with bus, pipe, and proxy.",
+      "githubRepo": "AmSach/parrotnet",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 6,
+      "created": "2026-07-08",
+      "pushed": "2026-07-08",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-parrotnet.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/parrotnet",
+      "links": []
+    },
+    {
+      "name": "swarmdraft",
+      "rank": 74,
+      "tcs": 22,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Deterministic battery-aware task auctions for robot swarms",
+      "long": "Deterministic battery-aware task auctions for robot swarms",
+      "githubRepo": "AmSach/swarmdraft",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 7,
+      "created": "2026-07-19",
+      "pushed": "2026-07-19",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-swarmdraft.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/swarmdraft",
+      "links": []
+    },
+    {
+      "name": "babelbeacon",
+      "rank": 75,
+      "tcs": 22,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Pure stdlib Python IP geolocation - HTTP (ip-api.com) + offline MaxMind MMDB backends, with built-in timezone resolution and haversine distance. One small dataclass for results. CLI included.",
+      "long": "Pure stdlib Python IP geolocation - HTTP (ip-api.com) + offline MaxMind MMDB backends, with built-in timezone resolution and haversine distance. One small dataclass for results. CLI included.",
+      "githubRepo": "AmSach/babelbeacon",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 5,
+      "created": "2026-07-08",
+      "pushed": "2026-07-08",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-babelbeacon.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/babelbeacon",
+      "links": []
+    },
+    {
+      "name": "nexus-server",
+      "rank": 76,
+      "tcs": 22,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/nexus-server",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 12,
+      "created": "2026-04-21",
+      "pushed": "2026-04-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-nexus-server.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/nexus-server",
+      "links": []
+    },
+    {
+      "name": "essay-vault",
+      "rank": 77,
+      "tcs": 21,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "TypeScript \u00b7 Public Repo",
+      "desc": "ARCHIVED: essay-vault - personal essay collection (deprecated; replaced by Lingua-PDF)",
+      "long": "ARCHIVED: essay-vault - personal essay collection (deprecated; replaced by Lingua-PDF)",
+      "githubRepo": "AmSach/essay-vault",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 21,
+      "created": "2026-06-07",
+      "pushed": "2026-06-07",
+      "license": null,
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "master",
+      "shots": [
+        "shots/repo-essay-vault.svg"
+      ],
+      "stack": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/AmSach/essay-vault",
+      "links": []
+    },
+    {
+      "name": "blinkspan",
+      "rank": 78,
+      "tcs": 21,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "blinkspan - deterministic packet-level network link simulator for testing real-time protocols (zero-dep, single file, MIT)",
+      "long": "blinkspan - deterministic packet-level network link simulator for testing real-time protocols (zero-dep, single file, MIT)",
+      "githubRepo": "AmSach/blinkspan",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 4,
+      "created": "2026-07-12",
+      "pushed": "2026-07-12",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-blinkspan.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/blinkspan",
+      "links": []
+    },
+    {
+      "name": "PromptForge",
+      "rank": 79,
+      "tcs": 21,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "PromptForge - Version Control for LLM Prompts PromptForge is a CLI toolkit that brings Git-like version control to LLM prompts. Fork prompt versions, diff them, run regression tests, and cherry-pick the best ve",
+      "long": "PromptForge - Version Control for LLM Prompts PromptForge is a CLI toolkit that brings Git-like version control to LLM prompts. Fork prompt versions, diff them, run regression tests, and cherry-pick the best ve",
+      "githubRepo": "AmSach/PromptForge",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 6,
+      "created": "2026-05-14",
+      "pushed": "2026-05-14",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-promptforge.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/PromptForge",
+      "links": []
+    },
+    {
+      "name": "ember-sense",
+      "rank": 80,
+      "tcs": 21,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/ember-sense",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-07-20",
+      "pushed": "2026-07-20",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-ember-sense.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/ember-sense",
+      "links": []
+    },
+    {
+      "name": "meshfwd",
+      "rank": 81,
+      "tcs": 21,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Zero-dep probabilistic-routing simulator for Delay-/Disruption-Tolerant Networks (DTN). PRoPHET-style transitivity, priority-aware buffer eviction, 30 unit tests, pure stdlib.",
+      "long": "Zero-dep probabilistic-routing simulator for Delay-/Disruption-Tolerant Networks (DTN). PRoPHET-style transitivity, priority-aware buffer eviction, 30 unit tests, pure stdlib.",
+      "githubRepo": "AmSach/meshfwd",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-07-14",
+      "pushed": "2026-07-14",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-meshfwd.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/meshfwd",
+      "links": []
+    },
+    {
+      "name": "shardcast",
+      "rank": 82,
+      "tcs": 21,
+      "tier": "Tier B // Protocols, Security & Tooling",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Zero-dep LAN file transfer over UDP multicast discovery + TCP. One file, ~370 lines, no pip install.",
+      "long": "Zero-dep LAN file transfer over UDP multicast discovery + TCP. One file, ~370 lines, no pip install.",
+      "githubRepo": "AmSach/shardcast",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-07-13",
+      "pushed": "2026-07-13",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-shardcast.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/shardcast",
+      "links": []
+    },
+    {
+      "name": "subtracker",
+      "rank": 83,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Stdlib-only Python CLI to track AI/SaaS subscription cost vs. value. Plain text YAML data, zero deps.",
+      "long": "Stdlib-only Python CLI to track AI/SaaS subscription cost vs. value. Plain text YAML data, zero deps.",
+      "githubRepo": "AmSach/subtracker",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-07-05",
+      "pushed": "2026-07-05",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-subtracker.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/subtracker",
+      "links": []
+    },
+    {
+      "name": "ZoClone",
+      "rank": 84,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Open-source Python reimplementation of Zo Computer's agent + skills + compute stack",
+      "long": "Open-source Python reimplementation of Zo Computer's agent + skills + compute stack",
+      "githubRepo": "AmSach/ZoClone",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-06-21",
+      "pushed": "2026-06-21",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-zoclone.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/ZoClone",
+      "links": []
+    },
+    {
+      "name": "ProbeSentinel",
+      "rank": 85,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/ProbeSentinel",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 7,
+      "created": "2026-05-18",
+      "pushed": "2026-05-18",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-probesentinel.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/ProbeSentinel",
+      "links": []
+    },
+    {
+      "name": "compute-pool-frontend",
+      "rank": 86,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "TypeScript \u00b7 Public Repo",
+      "desc": "TypeScript engineering repository by Aman Sachan.",
+      "long": "TypeScript engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/compute-pool-frontend",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 10,
+      "created": "2026-04-22",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "TypeScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-compute-pool-frontend.svg"
+      ],
+      "stack": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/AmSach/compute-pool-frontend",
+      "links": []
+    },
+    {
+      "name": "SurfaceLedger",
+      "rank": 87,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "SurfaceLedger snapshots the public API of a Python source tree without importing or executing it, then reports additions, removals, and signature changes between snapshots.",
+      "long": "SurfaceLedger snapshots the public API of a Python source tree without importing or executing it, then reports additions, removals, and signature changes between snapshots.",
+      "githubRepo": "AmSach/SurfaceLedger",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 7,
+      "created": "2026-07-15",
+      "pushed": "2026-07-15",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-surfaceledger.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/SurfaceLedger",
+      "links": []
+    },
+    {
+      "name": "prompt-shield",
+      "rank": 88,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Zero-dep prompt-injection scanner in 200 lines of pure Python. 18+ patterns, 0-100 risk score, <1ms scan time.",
+      "long": "Zero-dep prompt-injection scanner in 200 lines of pure Python. 18+ patterns, 0-100 risk score, <1ms scan time.",
+      "githubRepo": "AmSach/prompt-shield",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-07-11",
+      "pushed": "2026-07-11",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-prompt-shield.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/prompt-shield",
+      "links": []
+    },
+    {
+      "name": "WhisperProbe",
+      "rank": 89,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Self-hosted network diagnostic probe with REST API and WebSocket stream",
+      "long": "Self-hosted network diagnostic probe with REST API and WebSocket stream",
+      "githubRepo": "AmSach/WhisperProbe",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-05-22",
+      "pushed": "2026-05-22",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-whisperprobe.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/WhisperProbe",
+      "links": []
+    },
+    {
+      "name": "capseal",
+      "rank": 90,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Offline HMAC capability tokens for intermittently connected devices",
+      "long": "Offline HMAC capability tokens for intermittently connected devices",
+      "githubRepo": "AmSach/capseal",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 6,
+      "created": "2026-07-18",
+      "pushed": "2026-07-18",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-capseal.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/capseal",
+      "links": []
+    },
+    {
+      "name": "cowrie",
+      "rank": 91,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Zero-dep process crash-watcher - runs any command, prints a structured JSON crash report with last stdout/stderr, signal name, exit code, and peak RSS.",
+      "long": "Zero-dep process crash-watcher - runs any command, prints a structured JSON crash report with last stdout/stderr, signal name, exit code, and peak RSS.",
+      "githubRepo": "AmSach/cowrie",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-07-14",
+      "pushed": "2026-07-14",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-cowrie.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/cowrie",
+      "links": []
+    },
+    {
+      "name": "india-daily",
+      "rank": 92,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Daily India news brief - 600+ RSS feeds \u2192 categorized, deduplicated, emailed every morning at 8 AM IST",
+      "long": "Daily India news brief - 600+ RSS feeds \u2192 categorized, deduplicated, emailed every morning at 8 AM IST",
+      "githubRepo": "AmSach/india-daily",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-06-05",
+      "pushed": "2026-06-05",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-india-daily.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/india-daily",
+      "links": []
+    },
+    {
+      "name": "gitcognitive",
+      "rank": 93,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/gitcognitive",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-05-19",
+      "pushed": "2026-05-19",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-gitcognitive.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/gitcognitive",
+      "links": []
+    },
+    {
+      "name": "faultloom",
+      "rank": 94,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Deterministic fault injection for newline-delimited JSON event streams. Use it to test retry logic, idempotency, ordering, and back-pressure without a live network or flaky timing.",
+      "long": "Deterministic fault injection for newline-delimited JSON event streams. Use it to test retry logic, idempotency, ordering, and back-pressure without a live network or flaky timing.",
+      "githubRepo": "AmSach/faultloom",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 3,
+      "files": 6,
+      "created": "2026-07-16",
+      "pushed": "2026-07-16",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-faultloom.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/faultloom",
+      "links": []
+    },
+    {
+      "name": "btc-router",
+      "rank": 95,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Bitcoin on-chain intelligence router - real-time mempool analysis, fee estimation, and UTXO optimization without a full node",
+      "long": "Bitcoin on-chain intelligence router - real-time mempool analysis, fee estimation, and UTXO optimization without a full node",
+      "githubRepo": "AmSach/btc-router",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 2,
+      "created": "2026-04-30",
+      "pushed": "2026-04-30",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-btc-router.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/btc-router",
+      "links": []
+    },
+    {
+      "name": "beaconweave",
+      "rank": 96,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Signed, replay-safe status beacons for intermittently connected devices",
+      "long": "Signed, replay-safe status beacons for intermittently connected devices",
+      "githubRepo": "AmSach/beaconweave",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 1,
+      "created": "2026-07-18",
+      "pushed": "2026-07-18",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-beaconweave.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/beaconweave",
+      "links": []
+    },
+    {
+      "name": "netpulse",
+      "rank": 97,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Explainable network-health reports from passive packet observations",
+      "long": "Explainable network-health reports from passive packet observations",
+      "githubRepo": "AmSach/netpulse",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 7,
+      "created": "2026-07-17",
+      "pushed": "2026-07-17",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-netpulse.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/netpulse",
+      "links": []
+    },
+    {
+      "name": "driftlock",
+      "rank": 98,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "DriftLock is a tiny, dependency-free Python protocol core for intermittently connected sensors, robots, and field nodes. It adds authenticated framing and persistent replay protection without requiring a broker",
+      "long": "DriftLock is a tiny, dependency-free Python protocol core for intermittently connected sensors, robots, and field nodes. It adds authenticated framing and persistent replay protection without requiring a broker",
+      "githubRepo": "AmSach/driftlock",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 8,
+      "created": "2026-07-16",
+      "pushed": "2026-07-16",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-driftlock.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/driftlock",
+      "links": []
+    },
+    {
+      "name": "sentience-v3",
+      "rank": 99,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "STALE - merged into AmSach/Sentience",
+      "long": "STALE - merged into AmSach/Sentience",
+      "githubRepo": "AmSach/sentience-v3",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 1,
+      "created": "2026-07-01",
+      "pushed": "2026-07-01",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-sentience-v3.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/sentience-v3",
+      "links": []
+    },
+    {
+      "name": "tailweave",
+      "rank": 100,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Deterministic retry tail-latency simulator for fan-out services",
+      "long": "Deterministic retry tail-latency simulator for fan-out services",
+      "githubRepo": "AmSach/tailweave",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 1,
+      "created": "2026-07-17",
+      "pushed": "2026-07-17",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-tailweave.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/tailweave",
+      "links": []
+    },
+    {
+      "name": "packetloom",
+      "rank": 101,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "PacketLoom is a zero-dependency Python planner for intermittent edge networks: satellite passes, disaster-relief radios, drone relays, and battery-powered sensor links that are only available during scheduled c",
+      "long": "PacketLoom is a zero-dependency Python planner for intermittent edge networks: satellite passes, disaster-relief radios, drone relays, and battery-powered sensor links that are only available during scheduled c",
+      "githubRepo": "AmSach/packetloom",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 7,
+      "created": "2026-07-17",
+      "pushed": "2026-07-17",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-packetloom.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/packetloom",
+      "links": []
+    },
+    {
+      "name": "quorumlight",
+      "rank": 102,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Battery-aware consensus for sensor networks that cannot stay online. A field mesh should not trust every reading equally: a nearly-dead node may be stale, while a noisy node may be an outlier. QuorumLight combi",
+      "long": "Battery-aware consensus for sensor networks that cannot stay online. A field mesh should not trust every reading equally: a nearly-dead node may be stale, while a noisy node may be an outlier. QuorumLight combi",
+      "githubRepo": "AmSach/quorumlight",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 5,
+      "created": "2026-07-15",
+      "pushed": "2026-07-15",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-quorumlight.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/quorumlight",
+      "links": []
+    },
+    {
+      "name": "NeuroCLI",
+      "rank": 103,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "AI Shell Copilot - natural language to shell commands",
+      "long": "AI Shell Copilot - natural language to shell commands",
+      "githubRepo": "AmSach/NeuroCLI",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 1,
+      "created": "2026-05-10",
+      "pushed": "2026-05-10",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-neurocli.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/NeuroCLI",
+      "links": []
+    },
+    {
+      "name": "buggy-calculator",
+      "rank": 104,
+      "tcs": 21,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Python engineering repository by Aman Sachan.",
+      "long": "Python engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/buggy-calculator",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 2,
+      "created": "2026-05-17",
+      "pushed": "2026-05-17",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "master",
+      "shots": [
+        "shots/repo-buggy-calculator.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/buggy-calculator",
+      "links": []
+    },
+    {
+      "name": "tracelet",
+      "rank": 105,
+      "tcs": 20,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Zero-dependency NDJSON distributed-trace critical-path summarizer",
+      "long": "Zero-dependency NDJSON distributed-trace critical-path summarizer",
+      "githubRepo": "AmSach/tracelet",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 1,
+      "created": "2026-07-19",
+      "pushed": "2026-07-19",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-tracelet.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/tracelet",
+      "links": []
+    },
+    {
+      "name": "relayproof",
+      "rank": 106,
+      "tcs": 20,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "RelayProof creates compact, replay-aware delivery receipts for devices that connect only occasionally. A sender can attach a receipt to a message, and a receiver can verify that the body was not modified, the r",
+      "long": "RelayProof creates compact, replay-aware delivery receipts for devices that connect only occasionally. A sender can attach a receipt to a message, and a receiver can verify that the body was not modified, the r",
+      "githubRepo": "AmSach/relayproof",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 6,
+      "created": "2026-07-19",
+      "pushed": "2026-07-19",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-relayproof.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/relayproof",
+      "links": []
+    },
+    {
+      "name": "edgeweave",
+      "rank": 107,
+      "tcs": 20,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Earliest-arrival routing for scheduled edge-network contacts",
+      "long": "Earliest-arrival routing for scheduled edge-network contacts",
+      "githubRepo": "AmSach/edgeweave",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 1,
+      "created": "2026-07-16",
+      "pushed": "2026-07-16",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-edgeweave.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/edgeweave",
+      "links": []
+    },
+    {
+      "name": "AmSach",
+      "rank": 108,
+      "tcs": 20,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Aman Sachan | B-School Data Analytics & Decision Strategy Portfolio",
+      "long": "Aman Sachan | B-School Data Analytics & Decision Strategy Portfolio",
+      "githubRepo": "AmSach/AmSach",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 3,
+      "files": 3,
+      "created": "2026-11-08",
+      "pushed": "2026-11-13",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-amsach.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/AmSach",
+      "links": []
+    },
+    {
+      "name": "sarva-node",
+      "rank": 109,
+      "tcs": 20,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Sarva - Compute Pool Node Agent",
+      "long": "Sarva - Compute Pool Node Agent",
+      "githubRepo": "AmSach/sarva-node",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 3,
+      "created": "2026-04-22",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sarva-node.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/sarva-node",
+      "links": []
+    },
+    {
+      "name": "compute-pool-node",
+      "rank": 110,
+      "tcs": 20,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Node Agent for ComputePool - Docker image",
+      "long": "Node Agent for ComputePool - Docker image",
+      "githubRepo": "AmSach/compute-pool-node",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-04-22",
+      "pushed": "2026-04-22",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-compute-pool-node.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/compute-pool-node",
+      "links": []
+    },
+    {
+      "name": "Sentinel",
+      "rank": 111,
+      "tcs": 18,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "JavaScript \u00b7 Public Repo",
+      "desc": "aml",
+      "long": "aml",
+      "githubRepo": "AmSach/Sentinel",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 6,
+      "created": "2026-04-07",
+      "pushed": "2026-06-06",
+      "license": null,
+      "watchers": 0,
+      "language": "JavaScript",
+      "branch": "main",
+      "shots": [
+        "shots/repo-sentinel.svg"
+      ],
+      "stack": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/AmSach/Sentinel",
+      "links": []
+    },
+    {
+      "name": "Lingua-PDF",
+      "rank": 112,
+      "tcs": 18,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "HTML \u00b7 Public Repo",
+      "desc": "ARCHIVED: Lingua-PDF - see active Lingua repo",
+      "long": "ARCHIVED: Lingua-PDF - see active Lingua repo",
+      "githubRepo": "AmSach/Lingua-PDF",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 10,
+      "files": 14,
+      "created": "2026-06-07",
+      "pushed": "2026-06-07",
+      "license": null,
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "master",
+      "shots": [
+        "shots/repo-lingua-pdf.svg"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "url": "https://github.com/AmSach/Lingua-PDF",
+      "links": []
+    },
+    {
+      "name": "crayondrift",
+      "rank": 113,
+      "tcs": 18,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "HTML \u00b7 Public Repo",
+      "desc": "Real-time collaborative whiteboard - single HTML file, Yjs CRDT + WebRTC mesh, no server required.",
+      "long": "Real-time collaborative whiteboard - single HTML file, Yjs CRDT + WebRTC mesh, no server required.",
+      "githubRepo": "AmSach/crayondrift",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "files": 4,
+      "created": "2026-07-10",
+      "pushed": "2026-07-10",
+      "license": "MIT",
+      "watchers": 0,
+      "language": "HTML",
+      "branch": "master",
+      "shots": [
+        "shots/repo-crayondrift.svg"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "url": "https://github.com/AmSach/crayondrift",
+      "links": []
+    },
+    {
+      "name": "tv-calibration",
+      "rank": 114,
+      "tcs": 18,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Software engineering repository by Aman Sachan.",
+      "long": "Software engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/tv-calibration",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-06-29",
+      "pushed": "2026-06-29",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-tv-calibration.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/tv-calibration",
+      "links": []
+    },
+    {
+      "name": "AmanSachanResearch",
+      "rank": 115,
+      "tcs": 18,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Aman Sachan's personal research index",
+      "long": "Aman Sachan's personal research index",
+      "githubRepo": "AmSach/AmanSachanResearch",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-05-05",
+      "pushed": "2026-05-05",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-amansachanresearch.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/AmanSachanResearch",
+      "links": []
+    },
+    {
+      "name": "MeshMind",
+      "rank": 116,
+      "tcs": 18,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Software engineering repository by Aman Sachan.",
+      "long": "Software engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/MeshMind",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-05-01",
+      "pushed": "2026-05-01",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-meshmind.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/MeshMind",
+      "links": []
+    },
+    {
+      "name": "claw-local",
+      "rank": 117,
+      "tcs": 18,
+      "tier": "Tier C // Research Labs & Utilities",
+      "tag": "Python \u00b7 Public Repo",
+      "desc": "Software engineering repository by Aman Sachan.",
+      "long": "Software engineering repository by Aman Sachan.",
+      "githubRepo": "AmSach/claw-local",
+      "more": true,
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "files": 3,
+      "created": "2026-04-23",
+      "pushed": "2026-04-23",
+      "license": null,
+      "watchers": 0,
+      "language": "Python",
+      "branch": "main",
+      "shots": [
+        "shots/repo-claw-local.svg"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "url": "https://github.com/AmSach/claw-local",
+      "links": []
+    }
+  ],
+  "talks": [
+    {
+      "name": "IIM Bangalore Founder's Dilemma & Crown Jewel",
+      "place": "Bengaluru, India",
+      "when": "2026",
+      "lat": 12.97,
+      "lon": 77.59,
+      "desc": "National Finalist across venture unit economics (CAC, LTV, Payback) and corporate balance sheet stress-testing.",
+      "url": "https://www.linkedin.com/in/theamansachan",
+      "photo": "shots/talk-iimb.svg",
+      "photos": []
+    },
+    {
+      "name": "IIM Indore Enigma & Epinoia",
+      "place": "Indore, India",
+      "when": "2026",
+      "lat": 22.72,
+      "lon": 75.86,
+      "desc": "National Finalist in business strategy (Enigma) and applied tech hackathon (Epinoia).",
+      "url": "https://www.linkedin.com/in/theamansachan",
+      "photo": "shots/talk-iimi.svg",
+      "photos": []
+    },
+    {
+      "name": "IIT Bombay Techfest",
+      "place": "Mumbai, India",
+      "when": "2025",
+      "lat": 19.07,
+      "lon": 72.88,
+      "desc": "Runner-up in autonomous robotics hardware build and real-time navigation.",
+      "url": "https://github.com/AmSach/voxelnav",
+      "photo": "shots/talk-iitb.svg",
+      "photos": []
+    },
+    {
+      "name": "IIT Kanpur Techkriti & IIT Delhi Stratagize",
+      "place": "Kanpur / New Delhi, India",
+      "when": "2025 - 2026",
+      "lat": 28.61,
+      "lon": 77.21,
+      "desc": "2nd Runner-up at IIT Kanpur Techkriti; National Finalist at IIT Delhi Stratagize supply chain case.",
+      "url": "https://www.linkedin.com/in/theamansachan",
+      "photo": "shots/talk-iitk.svg",
+      "photos": []
+    }
+  ],
+  "wallRepos": [
+    [
+      "AmSach/maple",
+      2
+    ],
+    [
+      "AmSach/voxelnav",
+      2
+    ],
+    [
+      "AmSach/decision-analytics-engine",
+      2
+    ],
+    [
+      "AmSach/latency-engine",
+      2
+    ],
+    [
+      "AmSach/middleout-lattice",
+      2
+    ],
+    [
+      "AmSach/GhostPilot",
+      2
+    ]
+  ],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "intro + contribution ink"
+    }
+  ],
+  "oss": {
+    "mergedCount": 59,
+    "openCount": 65,
+    "reposCount": 53,
+    "merged": [
+      {
+        "repo": "tensorflow/tensorflow",
+        "number": 117023,
+        "title": "fix math_ops: use float64 for complex_abs in sign() to avoid underflow for small inputs",
+        "url": "https://github.com/tensorflow/tensorflow/pull/117023",
+        "stars": 201431,
+        "language": "C++"
+      },
+      {
+        "repo": "Chuyu-Team/Dism-Multi-language",
+        "number": 1185,
+        "title": "fix: correct 4 English typos in en.xml (issue #1184)",
+        "url": "https://github.com/Chuyu-Team/Dism-Multi-language/pull/1185",
+        "stars": 20905,
+        "language": "HTML"
+      },
+      {
+        "repo": "autokey/autokey",
+        "number": 1168,
+        "title": "fix: remove leftover debug print() calls in UnityLauncher.rebuild_menu",
+        "url": "https://github.com/autokey/autokey/pull/1168",
+        "stars": 3912,
+        "language": "Python"
+      },
+      {
+        "repo": "openags/paper-search-mcp",
+        "number": 72,
+        "title": "fix: handle None fieldsOfStudy in Semantic Scholar parser",
+        "url": "https://github.com/openags/paper-search-mcp/pull/72",
+        "stars": 3273,
+        "language": "Python"
+      },
+      {
+        "repo": "openags/paper-search-mcp",
+        "number": 85,
+        "title": "fix: replace bare except: with except Exception: in iacr.py",
+        "url": "https://github.com/openags/paper-search-mcp/pull/85",
+        "stars": 3273,
+        "language": "Python"
+      },
+      {
+        "repo": "thepowersgang/mrustc",
+        "number": 413,
+        "title": "fix(scripts): use RuntimeError instead of bare string in demangle.py",
+        "url": "https://github.com/thepowersgang/mrustc/pull/413",
+        "stars": 2569,
+        "language": "C++"
+      },
+      {
+        "repo": "bugsink/bugsink",
+        "number": 382,
+        "title": "fix: prevent module name overlap with version using break-words and flex-wrap",
+        "url": "https://github.com/bugsink/bugsink/pull/382",
+        "stars": 2239,
+        "language": "Python"
+      },
+      {
+        "repo": "HuangOwen/Awesome-LLM-Compression",
+        "number": 196,
+        "title": "Add MAPLE (Structural MoE Compression Framework)",
+        "url": "https://github.com/HuangOwen/Awesome-LLM-Compression/pull/196",
+        "stars": 1903,
+        "language": ""
+      },
+      {
+        "repo": "wustho/epr",
+        "number": 70,
+        "title": "fix: use raw strings for regex patterns with escaped brackets",
+        "url": "https://github.com/wustho/epr/pull/70",
+        "stars": 1420,
+        "language": "Python"
+      },
+      {
+        "repo": "stravo1/obsidian-gdrive-sync",
+        "number": 100,
+        "title": "fix: remove debug console.log statements from main.ts",
+        "url": "https://github.com/stravo1/obsidian-gdrive-sync/pull/100",
+        "stars": 1064,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "dscalzi/HeliosLauncher",
+        "number": 395,
+        "title": "fix: correct operator precedence in _resolveModuleLibraries",
+        "url": "https://github.com/dscalzi/HeliosLauncher/pull/395",
+        "stars": 1028,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "TheDeathDragon/LiveTranslate",
+        "number": 22,
+        "title": "fix: validate existing venv before reusing it (issue #18)",
+        "url": "https://github.com/TheDeathDragon/LiveTranslate/pull/22",
+        "stars": 945,
+        "language": "Python"
+      },
+      {
+        "repo": "briehq/brie-extension",
+        "number": 289,
+        "title": "fix: remove debug console.log from rewind-player",
+        "url": "https://github.com/briehq/brie-extension/pull/289",
+        "stars": 724,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "danielfm/pybreaker",
+        "number": 106,
+        "title": "fix: replace Python 2 print statement with print() in README",
+        "url": "https://github.com/danielfm/pybreaker/pull/106",
+        "stars": 710,
+        "language": "Python"
+      },
+      {
+        "repo": "vutran1710/PyrateLimiter",
+        "number": 280,
+        "title": "fix: add close() method to avoid ResourceWarning about unclosed transports",
+        "url": "https://github.com/vutran1710/PyrateLimiter/pull/280",
+        "stars": 532,
+        "language": "Python"
+      },
+      {
+        "repo": "azat-io/todoctor",
+        "number": 8,
+        "title": "fix: replace unwrap() calls with proper error handling in collect_todo_history",
+        "url": "https://github.com/azat-io/todoctor/pull/8",
+        "stars": 525,
+        "language": "Rust"
+      },
+      {
+        "repo": "rmartin16/qbittorrent-api",
+        "number": 627,
+        "title": "fix: correct syntax errors in code examples in behavior&configuration.rst",
+        "url": "https://github.com/rmartin16/qbittorrent-api/pull/627",
+        "stars": 518,
+        "language": "Python"
+      },
+      {
+        "repo": "rmartin16/qbittorrent-api",
+        "number": 628,
+        "title": "fix: correct copy-paste docstring error in rss_move_item",
+        "url": "https://github.com/rmartin16/qbittorrent-api/pull/628",
+        "stars": 518,
+        "language": "Python"
+      },
+      {
+        "repo": "kaanozhan/Frame",
+        "number": 58,
+        "title": "fix: XSS in markdown preview + plugin install command",
+        "url": "https://github.com/kaanozhan/Frame/pull/58",
+        "stars": 462,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "zzarcon/default-passive-events",
+        "number": 62,
+        "title": "fix: correct typo 'animationiteratio' \u2192 'animationiteration'",
+        "url": "https://github.com/zzarcon/default-passive-events/pull/62",
+        "stars": 364,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "bajankristof/nedb-promises",
+        "number": 81,
+        "title": "fix: reference correct local variable in Cursor TypeError message",
+        "url": "https://github.com/bajankristof/nedb-promises/pull/81",
+        "stars": 299,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "beeware/bugjar",
+        "number": 36,
+        "title": "fix: respect -p/--port option in both main.py and net.py",
+        "url": "https://github.com/beeware/bugjar/pull/36",
+        "stars": 256,
+        "language": "Python"
+      },
+      {
+        "repo": "xcc-zach/xtalk",
+        "number": 67,
+        "title": "fix: use modern Starlette TemplateResponse signature in sample app",
+        "url": "https://github.com/xcc-zach/xtalk/pull/67",
+        "stars": 250,
+        "language": "Python"
+      },
+      {
+        "repo": "franc6/ics_calendar",
+        "number": 272,
+        "title": "fix: replace bare except with except Exception",
+        "url": "https://github.com/franc6/ics_calendar/pull/272",
+        "stars": 202,
+        "language": "Python"
+      },
+      {
+        "repo": "projectdiscovery/utils",
+        "number": 744,
+        "title": "fix: use correct env var names in memguardian init",
+        "url": "https://github.com/projectdiscovery/utils/pull/744",
+        "stars": 142,
+        "language": "Go"
+      },
+      {
+        "repo": "github/annotated-logger",
+        "number": 141,
+        "title": "fix: correct post_call TypeVar in annotate_logs overload + docstring typos",
+        "url": "https://github.com/github/annotated-logger/pull/141",
+        "stars": 101,
+        "language": "Python"
+      },
+      {
+        "repo": "whiteout-project/bot",
+        "number": 88,
+        "title": "fix: replace bare except clauses with except Exception",
+        "url": "https://github.com/whiteout-project/bot/pull/88",
+        "stars": 96,
+        "language": "Python"
+      },
+      {
+        "repo": "Adya84/ha-world-cup-2026",
+        "number": 78,
+        "title": "fix(sensor): handle missing/None score dict in full_time_score",
+        "url": "https://github.com/Adya84/ha-world-cup-2026/pull/78",
+        "stars": 93,
+        "language": "Python"
+      },
+      {
+        "repo": "Adya84/ha-world-cup-2026",
+        "number": 81,
+        "title": "fix(coordinator): update met.no User-Agent to current manifest version",
+        "url": "https://github.com/Adya84/ha-world-cup-2026/pull/81",
+        "stars": 93,
+        "language": "Python"
+      },
+      {
+        "repo": "nautobot/nautobot-app-ssot",
+        "number": 1202,
+        "title": "fix(infoblox): pass *args **kwargs cleanly to super().run() to avoid TypeError",
+        "url": "https://github.com/nautobot/nautobot-app-ssot/pull/1202",
+        "stars": 63,
+        "language": "Python"
+      },
+      {
+        "repo": "voc0der/ytdl-material",
+        "number": 236,
+        "title": "fix: correct null check logic in Telegram request handler",
+        "url": "https://github.com/voc0der/ytdl-material/pull/236",
+        "stars": 58,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "dwdyer/familytree",
+        "number": 72,
+        "title": "fix: replace print(e) with logger.exception in Location.save",
+        "url": "https://github.com/dwdyer/familytree/pull/72",
+        "stars": 52,
+        "language": "Python"
+      },
+      {
+        "repo": "KTS-o7/better_bing_image_downloader",
+        "number": 35,
+        "title": "fix: include manifest_path in Result.__repr__ (issue #34)",
+        "url": "https://github.com/KTS-o7/better_bing_image_downloader/pull/35",
+        "stars": 51,
+        "language": "Python"
+      },
+      {
+        "repo": "juanmanueldaza/linkedin2md",
+        "number": 44,
+        "title": "fix: escape pipe and newline in markdown table cells (#40)",
+        "url": "https://github.com/juanmanueldaza/linkedin2md/pull/44",
+        "stars": 51,
+        "language": "Python"
+      },
+      {
+        "repo": "cneud/alto-tools",
+        "number": 31,
+        "title": "fix: handle ET.ParseError and unknown namespace in alto_parse",
+        "url": "https://github.com/cneud/alto-tools/pull/31",
+        "stars": 50,
+        "language": "Python"
+      },
+      {
+        "repo": "Saigesp/json-translate",
+        "number": 41,
+        "title": "fix: rename DEELP_SUPPORTED_LANGS typo to DEEPL_SUPPORTED_LANGS",
+        "url": "https://github.com/Saigesp/json-translate/pull/41",
+        "stars": 49,
+        "language": "Python"
+      },
+      {
+        "repo": "Saigesp/json-translate",
+        "number": 42,
+        "title": "fix: correct specifig typo to specific in docstrings",
+        "url": "https://github.com/Saigesp/json-translate/pull/42",
+        "stars": 49,
+        "language": "Python"
+      },
+      {
+        "repo": "Suhani1234-5/TourEase",
+        "number": 430,
+        "title": "fix: add auth middleware and ownership checks to review API routes",
+        "url": "https://github.com/Suhani1234-5/TourEase/pull/430",
+        "stars": 45,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "MakiDevelop/VirtualMe",
+        "number": 4,
+        "title": "fix: count unique source questions for triangulation, not turns",
+        "url": "https://github.com/MakiDevelop/VirtualMe/pull/4",
+        "stars": 28,
+        "language": "Python"
+      },
+      {
+        "repo": "Troptrap/MoneyPrinter-Enhanced",
+        "number": 38,
+        "title": "fix: remove duplicate API call in generate_metadata",
+        "url": "https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/38",
+        "stars": 20,
+        "language": "Python"
+      },
+      {
+        "repo": "Troptrap/MoneyPrinter-Enhanced",
+        "number": 40,
+        "title": "fix: convert exception to string before colored() in search.py",
+        "url": "https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/40",
+        "stars": 20,
+        "language": "Python"
+      },
+      {
+        "repo": "Troptrap/MoneyPrinter-Enhanced",
+        "number": 41,
+        "title": "fix docker: use bookworm instead of deprecated buster base image",
+        "url": "https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/41",
+        "stars": 20,
+        "language": "Python"
+      },
+      {
+        "repo": "multiformats/py-multihash",
+        "number": 59,
+        "title": "fix: correct broken format string in decode() TypeError message",
+        "url": "https://github.com/multiformats/py-multihash/pull/59",
+        "stars": 17,
+        "language": "Python"
+      },
+      {
+        "repo": "catull/calendariale",
+        "number": 672,
+        "title": "fix: correct htts typos to https in package.json URLs",
+        "url": "https://github.com/catull/calendariale/pull/672",
+        "stars": 17,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "Young-TW/yush",
+        "number": 48,
+        "title": "fix(shell): decode waitpid() status in exec_file (issue #40)",
+        "url": "https://github.com/Young-TW/yush/pull/48",
+        "stars": 15,
+        "language": "C++"
+      },
+      {
+        "repo": "moehrem/DiveraControl",
+        "number": 129,
+        "title": "fix: handle dict sorting in _get_alarm_data to prevent KeyError",
+        "url": "https://github.com/moehrem/DiveraControl/pull/129",
+        "stars": 14,
+        "language": "Python"
+      },
+      {
+        "repo": "aditiraj2006/KrishiSetu",
+        "number": 126,
+        "title": "fix: add null safety checks for firebaseUser.email",
+        "url": "https://github.com/aditiraj2006/KrishiSetu/pull/126",
+        "stars": 13,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "toolsforexperiments/instrumentserver",
+        "number": 142,
+        "title": "fix: raise descriptive error for empty/comments-only config files (#139)",
+        "url": "https://github.com/toolsforexperiments/instrumentserver/pull/142",
+        "stars": 13,
+        "language": "Python"
+      },
+      {
+        "repo": "brufino/paint_by_numbers",
+        "number": 2,
+        "title": "fix: convert set to list before random.sample in segmentation loop",
+        "url": "https://github.com/brufino/paint_by_numbers/pull/2",
+        "stars": 9,
+        "language": "Python"
+      },
+      {
+        "repo": "ryanfroese/homebridge-smartcielo",
+        "number": 11,
+        "title": "fix: prevent UnhandledPromiseRejection from crashing the child bridge (#10)",
+        "url": "https://github.com/ryanfroese/homebridge-smartcielo/pull/11",
+        "stars": 7,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "blaspat/hermes-node-plugin",
+        "number": 22,
+        "title": "fix: TokenStore.validate() leaks OSError from best-effort last_used_at write",
+        "url": "https://github.com/blaspat/hermes-node-plugin/pull/22",
+        "stars": 5,
+        "language": "Python"
+      },
+      {
+        "repo": "jweber93/tv-calibration",
+        "number": 356,
+        "title": "fix: show every predicted setting's reason and collapse AI Assistant by default",
+        "url": "https://github.com/jweber93/tv-calibration/pull/356",
+        "stars": 5,
+        "language": "Python"
+      },
+      {
+        "repo": "ByteJoseph/wormhole",
+        "number": 2,
+        "title": "fix: correct typo 'recieve' to 'receive' in README",
+        "url": "https://github.com/ByteJoseph/wormhole/pull/2",
+        "stars": 2,
+        "language": "Rust"
+      },
+      {
+        "repo": "inference-gateway/infer-action",
+        "number": 100,
+        "title": "fix(recover): retry push after pull --rebase on non-fast-forward rejection",
+        "url": "https://github.com/inference-gateway/infer-action/pull/100",
+        "stars": 2,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "TobiasGlaubach/pydocmaker",
+        "number": 11,
+        "title": "fix: pass merged template_params to backend renderers in to_html and to_tex",
+        "url": "https://github.com/TobiasGlaubach/pydocmaker/pull/11",
+        "stars": 1,
+        "language": "Python"
+      },
+      {
+        "repo": "aikitori/node-red-contrib-energy-charts",
+        "number": 2,
+        "title": "fix: ReferenceError in catch block when error response is undefined",
+        "url": "https://github.com/aikitori/node-red-contrib-energy-charts/pull/2",
+        "stars": 0,
+        "language": "HTML"
+      },
+      {
+        "repo": "AkashNegi1/CreatorLensAI",
+        "number": 5,
+        "title": "fix(rag): tolerate LLM citation drift in parseChunkCitations",
+        "url": "https://github.com/AkashNegi1/CreatorLensAI/pull/5",
+        "stars": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "sulthonzh/git-bulk",
+        "number": 8,
+        "title": "fix: include root directory itself in repo discovery",
+        "url": "https://github.com/sulthonzh/git-bulk/pull/8",
+        "stars": 0,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "LunchBox951/Plex-Management",
+        "number": 20,
+        "title": "fix(grab): reset stale progress and seed_ratio when reusing a terminal row (closes #16)",
+        "url": "https://github.com/LunchBox951/Plex-Management/pull/20",
+        "stars": 0,
+        "language": "Python"
+      }
+    ],
+    "open": [
+      {
+        "repo": "microsoft/vscode",
+        "number": 313804,
+        "title": "fix chat: skip fragment-only markdown links to avoid false 'File not found' warnings",
+        "url": "https://github.com/microsoft/vscode/pull/313804",
+        "stars": 195535,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "airbnb/lottie-web",
+        "number": 3203,
+        "title": "fix: add null check for process in DataManager worker onmessage handler",
+        "url": "https://github.com/airbnb/lottie-web/pull/3203",
+        "stars": 32826,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "semgrep/semgrep",
+        "number": 11670,
+        "title": "Add Go SQL injection rule for GORM Raw + query.Get + fmt.Sprintf",
+        "url": "https://github.com/semgrep/semgrep/pull/11670",
+        "stars": 18222,
+        "language": "C"
+      },
+      {
+        "repo": "golang/tools",
+        "number": 645,
+        "title": "gopls: prevent crash in ExtractToNewFile when bounds are invalid",
+        "url": "https://github.com/golang/tools/pull/645",
+        "stars": 8028,
+        "language": "Go"
+      },
+      {
+        "repo": "nteract/papermill",
+        "number": 879,
+        "title": "fix: parse parameter strings containing '='",
+        "url": "https://github.com/nteract/papermill/pull/879",
+        "stars": 6504,
+        "language": "Python"
+      },
+      {
+        "repo": "rafska/awesome-local-llm",
+        "number": 378,
+        "title": "Add MAPLE (MoE Pruning for Consumer GPUs)",
+        "url": "https://github.com/rafska/awesome-local-llm/pull/378",
+        "stars": 3117,
+        "language": ""
+      },
+      {
+        "repo": "huggingface/lighteval",
+        "number": 1236,
+        "title": "fix: prevent IndexError in Doc.get_golds() for out-of-bounds gold_index",
+        "url": "https://github.com/huggingface/lighteval/pull/1236",
+        "stars": 2598,
+        "language": "Python"
+      },
+      {
+        "repo": "XueFuzhao/awesome-mixture-of-experts",
+        "number": 17,
+        "title": "Add MAPLE: Manifold-Activated Pruning of Latent Experts for Sub-2-BPW Mixture-of-Experts Language Models",
+        "url": "https://github.com/XueFuzhao/awesome-mixture-of-experts/pull/17",
+        "stars": 1288,
+        "language": ""
+      },
+      {
+        "repo": "pydot/pydot",
+        "number": 552,
+        "title": "fix: correctly split port from quoted Node ids (closes #489)",
+        "url": "https://github.com/pydot/pydot/pull/552",
+        "stars": 1004,
+        "language": "Python"
+      },
+      {
+        "repo": "kartograph/kartograph.py",
+        "number": 131,
+        "title": "fix: replace bare except with specific exceptions in options.py",
+        "url": "https://github.com/kartograph/kartograph.py/pull/131",
+        "stars": 994,
+        "language": "Python"
+      },
+      {
+        "repo": "pompelmi/pompelmi",
+        "number": 191,
+        "title": "fix: expose types via the exports map so TS consumers can resolve them (#190)",
+        "url": "https://github.com/pompelmi/pompelmi/pull/191",
+        "stars": 681,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "pompelmi/pompelmi",
+        "number": 192,
+        "title": "fix(ClamdScanner): strip null terminator from clamd response (#189)",
+        "url": "https://github.com/pompelmi/pompelmi/pull/192",
+        "stars": 681,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "codecaution/Awesome-Mixture-of-Experts-Papers",
+        "number": 20,
+        "title": "Add MAPLE: Manifold-Activated Pruning of Latent Experts for Sub-2-BPW Mixture-of-Experts Language Models",
+        "url": "https://github.com/codecaution/Awesome-Mixture-of-Experts-Papers/pull/20",
+        "stars": 672,
+        "language": ""
+      },
+      {
+        "repo": "memoiry/Awesome-model-compression-and-acceleration",
+        "number": 10,
+        "title": "Add MAPLE: Manifold-Activated Pruning of Latent Experts for Sub-2-BPW Mixture-of-Experts Language Models",
+        "url": "https://github.com/memoiry/Awesome-model-compression-and-acceleration/pull/10",
+        "stars": 664,
+        "language": ""
+      },
+      {
+        "repo": "pimutils/todoman",
+        "number": 608,
+        "title": "fix: eliminate double space when priority is not set",
+        "url": "https://github.com/pimutils/todoman/pull/608",
+        "stars": 604,
+        "language": "Python"
+      },
+      {
+        "repo": "dyc3/opentogethertube",
+        "number": 2020,
+        "title": "fix: update Tubi info extractor to work with Tubi's new React Query API format",
+        "url": "https://github.com/dyc3/opentogethertube/pull/2020",
+        "stars": 590,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "frost-beta/sisi",
+        "number": 8,
+        "title": "fix: escape user-controlled query in HTML title to prevent injection",
+        "url": "https://github.com/frost-beta/sisi/pull/8",
+        "stars": 579,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "snyk-labs/nodejs-goof",
+        "number": 1605,
+        "title": "fix: replace hardcoded secret token with env var or crypto-random fallback",
+        "url": "https://github.com/snyk-labs/nodejs-goof/pull/1605",
+        "stars": 549,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "ottowayi/pycomm3",
+        "number": 337,
+        "title": "fix: use _len instead of _length in Array.decode range()",
+        "url": "https://github.com/ottowayi/pycomm3/pull/337",
+        "stars": 532,
+        "language": "Python"
+      },
+      {
+        "repo": "RekhuGopal/PythonHacks",
+        "number": 17,
+        "title": "fix: replace bare except with ClientError in glue_crawler.py",
+        "url": "https://github.com/RekhuGopal/PythonHacks/pull/17",
+        "stars": 516,
+        "language": "Python"
+      },
+      {
+        "repo": "laspy/laspy",
+        "number": 369,
+        "title": "fix: replace bare except with except Exception in open_las",
+        "url": "https://github.com/laspy/laspy/pull/369",
+        "stars": 511,
+        "language": "Python"
+      },
+      {
+        "repo": "Manisso/Crips",
+        "number": 13,
+        "title": "fix: modernize Python 2 syntax to Python 3",
+        "url": "https://github.com/Manisso/Crips/pull/13",
+        "stars": 506,
+        "language": "Python"
+      },
+      {
+        "repo": "NTMC-Community/MatchZoo-py",
+        "number": 169,
+        "title": "fix: prevent duplicate data when using multiple DataLoader workers",
+        "url": "https://github.com/NTMC-Community/MatchZoo-py/pull/169",
+        "stars": 500,
+        "language": "Python"
+      },
+      {
+        "repo": "peterh/pyobd",
+        "number": 9,
+        "title": "fix: convert Python 2 print statements to Python 3 syntax",
+        "url": "https://github.com/peterh/pyobd/pull/9",
+        "stars": 471,
+        "language": "Python"
+      },
+      {
+        "repo": "ggml-org/llama.cpp",
+        "number": 31894,
+        "title": "MAPLE Sub-5GB Gemma 4 26B & DeepSeek-Coder-V2-Lite In-VRAM Showcase Discussion",
+        "url": "https://github.com/ggml-org/llama.cpp/discussions/31894",
+        "stars": 100000,
+        "language": "C++"
+      }
+    ]
+  }
+}

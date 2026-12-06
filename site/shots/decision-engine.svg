@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e121a"/>
+      <stop offset="100%" stop-color="#080a0f"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="emeraldGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="roseGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame Background -->
+  <rect width="800" height="460" rx="10" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="798" height="458" rx="9" fill="none" stroke="#1e2738" stroke-width="2"/>
+
+  <!-- Top Header Bar -->
+  <rect width="800" height="52" rx="10" fill="#131926"/>
+  <rect x="0" y="51" width="800" height="1" fill="#1e2738"/>
+  
+  <!-- Terminal Dot Controls -->
+  <circle cx="26" cy="26" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="26" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="26" r="6" fill="#27c93f"/>
+
+  <!-- Main Title &amp; Subtitle -->
+  <text x="96" y="27" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold">Decision Analytics // Causal ML &amp; Profit Maximization Engine</text>
+  <text x="96" y="42" fill="#64748b" font-family="monospace" font-size="11">Double/Debiased Machine Learning &amp; Dynamic Game-Theoretic Pricing</text>
+
+  <!-- Top Right Verified Badge -->
+  <rect x="580" y="14" width="194" height="24" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+  <circle cx="594" cy="26" r="4" fill="#34d399"/>
+  <text x="606" y="30" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">50,000 TRANSACTIONS TESTED</text>
+
+  <!-- Top 3 Stat Summary Cards -->
+  <!-- Card 1 -->
+  <rect x="26" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="42" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">OPTIMAL PROFIT-MAXIMIZING PRICE</text>
+  <text x="42" y="118" fill="#38bdf8" font-family="monospace" font-size="20" font-weight="bold">$148.50 / unit</text>
+  <text x="42" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">+41.2% Gross Margin Expansion</text>
+
+  <!-- Card 2 -->
+  <rect x="282" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="298" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">MEASURED PRICE ELASTICITY</text>
+  <text x="298" y="118" fill="#34d399" font-family="monospace" font-size="20" font-weight="bold">ε = -1.42</text>
+  <text x="298" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">Statistically Significant (p &lt; 0.001)</text>
+
+  <!-- Card 3 -->
+  <rect x="538" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="554" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">OPERATING FLOAT GENERATED</text>
+  <text x="554" y="118" fill="#fbbf24" font-family="monospace" font-size="20" font-weight="bold">-36.4 Days CCC</text>
+  <text x="554" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">Free Working Capital Float for Growth</text>
+
+  <!-- Center Visual Display Area -->
+  <rect x="26" y="160" width="748" height="226" rx="8" fill="#0b0e14" stroke="#192231"/>
+  <!-- Left: Demand &amp; Profit Peak Graph -->
+  <text x="50" y="195" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="13" font-weight="bold">Causal Demand Curve &amp; Revenue Frontier</text>
+  
+  <line x1="60" y1="340" x2="460" y2="340" stroke="#334155"/>
+  <line x1="60" y1="210" x2="60" y2="340" stroke="#334155"/>
+  
+  <!-- Demand Curve (Cyan) -->
+  <path d="M 80,230 Q 180,260 280,290 T 440,330" fill="none" stroke="url(#cyanGlow)" stroke-width="3"/>
+  <text x="90" y="225" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">Q(P) Demand Curve (ε = -1.42)</text>
+
+  <!-- Profit Peak (Emerald) -->
+  <path d="M 80,335 Q 260,195 440,335" fill="none" stroke="url(#emeraldGlow)" stroke-width="2.5" stroke-dasharray="5,3"/>
+  <circle cx="260" cy="235" r="6" fill="#fbbf24"/>
+  <line x1="260" y1="235" x2="260" y2="340" stroke="#fbbf24" stroke-dasharray="3,3"/>
+  <text x="270" y="235" fill="#fbbf24" font-family="monospace" font-size="12" font-weight="bold">P* = $148.50 (Max Profit Peak)</text>
+
+  <!-- Divider -->
+  <line x1="495" y1="180" x2="495" y2="365" stroke="#1e293b"/>
+
+  <!-- Right: Working Capital Breakdown -->
+  <text x="515" y="195" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="13" font-weight="bold">Working Capital Float &amp; Retention</text>
+
+  <rect x="515" y="215" width="230" height="42" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="528" y="233" fill="#34d399" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">-36 Days Cash Float</text>
+  <text x="528" y="248" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="10">Customers pay before suppliers are owed</text>
+
+  <rect x="515" y="268" width="230" height="42" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="528" y="286" fill="#38bdf8" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">BG/NBD Customer Lifetime Value</text>
+  <text x="528" y="301" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="10">Accurately predicts 12-month cohort churn</text>
+
+  <rect x="515" y="321" width="230" height="42" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="528" y="339" fill="#fbbf24" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">Ostrom Defection Shield</text>
+  <text x="528" y="354" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="10">3 quantitative kill-gates prevent price wars</text>
+
+  <!-- Bottom Takeaway Banner -->
+  <rect x="26" y="396" width="748" height="48" rx="6" fill="#0d1420" stroke="#1d283a"/>
+  <circle cx="48" cy="420" r="10" fill="#10b981" opacity="0.2"/>
+  <path d="M 44,420 L 47,423 L 52,417" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+  <text x="68" y="416" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="12" font-weight="bold">The Plain-English Impact</text>
+  <text x="68" y="432" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11">Helps executive boards and businesses find the exact price that maximizes profit without alienating customers or burning marketing budgets.</text>
+</svg>

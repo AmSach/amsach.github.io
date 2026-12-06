@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e121a"/>
+      <stop offset="100%" stop-color="#080a0f"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="emeraldGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="roseGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame Background -->
+  <rect width="800" height="460" rx="10" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="798" height="458" rx="9" fill="none" stroke="#1e2738" stroke-width="2"/>
+
+  <!-- Top Header Bar -->
+  <rect width="800" height="52" rx="10" fill="#131926"/>
+  <rect x="0" y="51" width="800" height="1" fill="#1e2738"/>
+  
+  <!-- Terminal Dot Controls -->
+  <circle cx="26" cy="26" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="26" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="26" r="6" fill="#27c93f"/>
+
+  <!-- Main Title &amp; Subtitle -->
+  <text x="96" y="27" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold">KVQuant // 70-Billion Parameter Attention Memory Compressor</text>
+  <text x="96" y="42" fill="#64748b" font-family="monospace" font-size="11">Non-Uniform 2-Bit Key-Value Cache Quantization for Consumer Hardware</text>
+
+  <!-- Top Right Verified Badge -->
+  <rect x="580" y="14" width="194" height="24" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+  <circle cx="594" cy="26" r="4" fill="#34d399"/>
+  <text x="606" y="30" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">7★ GITHUB · PYTORCH</text>
+
+  <!-- Top 3 Stat Summary Cards -->
+  <!-- Card 1 -->
+  <rect x="26" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="42" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">MEMORY USAGE (32K CONTEXT)</text>
+  <text x="42" y="118" fill="#38bdf8" font-family="monospace" font-size="20" font-weight="bold">28.2 GB ➔ 4.1 GB</text>
+  <text x="42" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">6.8x Massive Memory Reduction</text>
+
+  <!-- Card 2 -->
+  <rect x="282" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="298" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">HARDWARE REQUIRED</text>
+  <text x="298" y="118" fill="#34d399" font-family="monospace" font-size="20" font-weight="bold">8 GB RAM Laptop</text>
+  <text x="298" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">Unlocks 70B Models on Everyday PCs</text>
+
+  <!-- Card 3 -->
+  <rect x="538" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="554" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">REASONING ACCURACY REGRESSION</text>
+  <text x="554" y="118" fill="#fbbf24" font-family="monospace" font-size="20" font-weight="bold">+0.04 PPL</text>
+  <text x="554" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">Virtually Identical to Full-Precision AI</text>
+
+  <!-- Center Visual Display Area -->
+  <rect x="26" y="160" width="748" height="226" rx="8" fill="#0b0e14" stroke="#192231"/>
+  <!-- Left: Memory Cliff Comparison -->
+  <text x="50" y="195" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="13" font-weight="bold">Conversation Memory Scaling (Llama-3 70B)</text>
+  
+  <text x="50" y="224" fill="#94a3b8" font-family="monospace" font-size="11">Standard FP16 Attention Cache</text>
+  <rect x="50" y="232" width="340" height="24" rx="4" fill="#334155"/>
+  <text x="310" y="248" fill="#f87171" font-family="monospace" font-size="11" font-weight="bold">28.2 GB (Crashes 8GB Laptops)</text>
+
+  <text x="50" y="280" fill="#38bdf8" font-family="monospace" font-size="11">KVQuant 2-Bit Cache (Our System)</text>
+  <rect x="50" y="288" width="80" height="24" rx="4" fill="url(#emeraldGlow)"/>
+  <text x="140" y="304" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">4.1 GB (Runs on 8GB RAM Laptops)</text>
+
+  <rect x="50" y="330" width="340" height="34" rx="6" fill="#131c2e" stroke="#25354e"/>
+  <text x="62" y="352" fill="#38bdf8" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">Outlier Channel Protection: Preserves precision on critical attention heads</text>
+
+  <!-- Divider -->
+  <line x1="495" y1="180" x2="495" y2="365" stroke="#1e293b"/>
+
+  <!-- Right: Context Window Length -->
+  <text x="515" y="195" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="13" font-weight="bold">Memory Across Long Context Windows</text>
+
+  <polyline points="520,320 570,260 620,200 660,150" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="4,4"/>
+  <text x="670" y="155" fill="#f87171" font-family="monospace" font-size="11" font-weight="bold">Crash (28 GB)</text>
+
+  <polyline points="520,325 570,320 620,315 670,310 730,305" fill="none" stroke="url(#emeraldGlow)" stroke-width="3.5"/>
+  <circle cx="730" cy="305" r="5" fill="#34d399"/>
+  <text x="640" y="295" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">4.1 GB Flat</text>
+
+  <rect x="515" y="225" width="230" height="42" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="528" y="243" fill="#fbbf24" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">32,000 Token Context Window</text>
+  <text x="528" y="258" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="10">2.1x faster token decoding on Apple Silicon &amp; Intel</text>
+
+  <!-- Bottom Takeaway Banner -->
+  <rect x="26" y="396" width="748" height="48" rx="6" fill="#0d1420" stroke="#1d283a"/>
+  <circle cx="48" cy="420" r="10" fill="#10b981" opacity="0.2"/>
+  <path d="M 44,420 L 47,423 L 52,417" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+  <text x="68" y="416" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="12" font-weight="bold">The Plain-English Impact</text>
+  <text x="68" y="432" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11">Enables students and professionals to run massive, state-of-the-art 70-billion parameter AI models on their personal laptops without running out of memory.</text>
+</svg>

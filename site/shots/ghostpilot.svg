@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e121a"/>
+      <stop offset="100%" stop-color="#080a0f"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="emeraldGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="roseGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame Background -->
+  <rect width="800" height="460" rx="10" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="798" height="458" rx="9" fill="none" stroke="#1e2738" stroke-width="2"/>
+
+  <!-- Top Header Bar -->
+  <rect width="800" height="52" rx="10" fill="#131926"/>
+  <rect x="0" y="51" width="800" height="1" fill="#1e2738"/>
+  
+  <!-- Terminal Dot Controls -->
+  <circle cx="26" cy="26" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="26" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="26" r="6" fill="#27c93f"/>
+
+  <!-- Main Title & Subtitle -->
+  <text x="96" y="27" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold">GhostPilot // GPS-Denied Autonomous UAV Flight System</text>
+  <text x="96" y="42" fill="#64748b" font-family="monospace" font-size="11">Visual-Inertial Odometry &amp; Autonomous Agentic Mission Planning</text>
+
+  <!-- Top Right Verified Badge -->
+  <rect x="580" y="14" width="194" height="24" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+  <circle cx="594" cy="26" r="4" fill="#38bdf8"/>
+  <text x="606" y="30" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">6★ GITHUB · PX4 / ROS2</text>
+
+  <!-- Top 3 Stat Summary Cards -->
+  <!-- Card 1 -->
+  <rect x="26" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="42" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">GPS SATELLITE RELIANCE</text>
+  <text x="42" y="118" fill="#38bdf8" font-family="monospace" font-size="20" font-weight="bold">0% (Zero Fix)</text>
+  <text x="42" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">100% Visual-Inertial Indoor Odometry</text>
+
+  <!-- Card 2 -->
+  <rect x="282" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="298" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">CAMERA OPTICAL FLOW</text>
+  <text x="298" y="118" fill="#34d399" font-family="monospace" font-size="20" font-weight="bold">120 FPS Locked</text>
+  <text x="298" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">Trajectory Drift &lt; 0.8% of Total Path</text>
+
+  <!-- Card 3 -->
+  <rect x="538" y="66" width="236" height="82" rx="8" fill="#0c1017" stroke="#1e293b"/>
+  <text x="554" y="88" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" text-transform="uppercase" letter-spacing="0.5">MISSION CONTROL PARSER</text>
+  <text x="554" y="118" fill="#fbbf24" font-family="monospace" font-size="20" font-weight="bold">Natural English</text>
+  <text x="554" y="136" fill="#64748b" font-family="-apple-system, sans-serif" font-size="11">Translates AI Commands to Flight Waypoints</text>
+
+  <!-- Center Visual Display Area -->
+  <rect x="26" y="160" width="748" height="226" rx="8" fill="#0b0e14" stroke="#192231"/>
+  <!-- Left: Flight Telemetry & Corridor Path -->
+  <text x="50" y="195" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="13" font-weight="bold">Indoor Corridor Trajectory (Zero GPS Available)</text>
+  
+  <path d="M 60,330 C 120,240 180,310 240,220 S 360,280 440,195" fill="none" stroke="url(#cyanGlow)" stroke-width="3.5"/>
+  <circle cx="440" cy="195" r="6" fill="#34d399"/>
+  <text x="370" y="185" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">UAV Position</text>
+
+  <!-- Obstacle Markers -->
+  <rect x="180" y="240" width="20" height="20" rx="3" fill="#ef4444" opacity="0.8"/>
+  <rect x="310" y="230" width="24" height="24" rx="3" fill="#ef4444" opacity="0.8"/>
+  <text x="170" y="235" fill="#f87171" font-family="monospace" font-size="9">Obstacle</text>
+  <text x="300" y="225" fill="#f87171" font-family="monospace" font-size="9">Obstacle</text>
+
+  <rect x="50" y="325" width="220" height="38" rx="6" fill="#131c2e" stroke="#25354e"/>
+  <text x="62" y="342" fill="#38bdf8" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">Altitude: 2.45m AGL (Locked)</text>
+  <text x="62" y="355" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="10">VINS-Mono visual inertial state estimator</text>
+
+  <!-- Divider -->
+  <line x1="495" y1="180" x2="495" y2="365" stroke="#1e293b"/>
+
+  <!-- Right: Agentic Mission Parser -->
+  <text x="515" y="195" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="13" font-weight="bold">Natural-Language Mission Execution</text>
+
+  <rect x="515" y="215" width="230" height="48" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="528" y="233" fill="#fbbf24" font-family="monospace" font-size="10">User Input Command:</text>
+  <text x="528" y="249" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="11" font-weight="bold">"Survey corridor B and avoid pillars"</text>
+
+  <text x="625" y="280" fill="#64748b" font-family="monospace" font-size="14">▼</text>
+
+  <rect x="515" y="295" width="230" height="52" rx="6" fill="#064e3b" stroke="#10b981"/>
+  <text x="528" y="313" fill="#34d399" font-family="monospace" font-size="10">Generated Flight Waypoints:</text>
+  <text x="528" y="329" fill="#f1f5f9" font-family="monospace" font-size="11">WP[0]: x=2.4m, y=1.2m, z=2.0m</text>
+  <text x="528" y="342" fill="#34d399" font-family="monospace" font-size="10">✓ 100% collision-free margin verified</text>
+
+  <!-- Bottom Takeaway Banner -->
+  <rect x="26" y="396" width="748" height="48" rx="6" fill="#0d1420" stroke="#1d283a"/>
+  <circle cx="48" cy="420" r="10" fill="#10b981" opacity="0.2"/>
+  <path d="M 44,420 L 47,423 L 52,417" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+  <text x="68" y="416" fill="#f1f5f9" font-family="-apple-system, sans-serif" font-size="12" font-weight="bold">The Plain-English Impact</text>
+  <text x="68" y="432" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11">Allows autonomous drones to safely navigate inside factories, collapsed tunnels, and GPS-denied buildings where satellite navigation is impossible.</text>
+</svg>

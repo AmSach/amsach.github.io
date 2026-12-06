@@ -1,0 +1,278 @@
+"""
+Scores and extracts top-48 experts per layer from imatrix data.
+Formula: score = count * sqrt(energy + 1e-8)
+Tie-breaker: Router gate input weight norm for dormant experts.
+Outputs: expert_selection_map.json
+"""
+import os
+import sys
+import json
+import numpy as np
+import gguf
+BASE_DIR     = os.path.dirname(os.path.abspath(__file__))
+IMATRIX_PATH = os.path.join(BASE_DIR, "comprehensive_imatrix.gguf")
+OUTPUT_JSON  = os.path.join(BASE_DIR, "expert_selection_map.json")
+N_EXPERTS    = 48
+def main():
+    print("=" * 80)
+    print("  MAPLE: Manifold-Activated Pruning of Latent Experts - Profiler")
+    print(f"  Input imatrix: {IMATRIX_PATH}")
+    print(f"  Target experts per layer: {N_EXPERTS}")
+    print("=" * 80)
+    if not os.path.exists(IMATRIX_PATH):
+        raise FileNotFoundError(f"imatrix not found at: {IMATRIX_PATH}")
+    reader = gguf.GGUFReader(IMATRIX_PATH)
+    tensor_map = {t.name: t for t in reader.tensors}
+    layer_experts = {}
+    coverages = []
+    for l in range(30):
+        counts_name = f"blk.{l}.ffn_down_exps.weight.imatrix.call_counts"
+        insum2_name = f"blk.{l}.ffn_down_exps.weight.imatrix.in_sum2"
+        if counts_name not in tensor_map:
+            raise KeyError(f"Missing {counts_name} in imatrix!")
+        counts = tensor_map[counts_name].data.flatten().astype(np.float64) # (128,)
+        if insum2_name in tensor_map:
+            in_sum2 = tensor_map[insum2_name].data.astype(np.float64) # (128, 704)
+            energy = np.mean(in_sum2, axis=1) # (128,)
+            score = counts * np.sqrt(energy + 1e-8)
+        else:
+            score = counts.copy()
+        # Tie-breaker for zero-count / dormant experts: router weight norm
+        zero_mask = (counts == 0)
+        if np.any(zero_mask):
+            gate_name = f"blk.{l}.ffn_gate_inp.weight"
+            if gate_name in tensor_map:
+                gate_w = tensor_map[gate_name].data.astype(np.float64)
+                # Compute L2 norm across input dimension
+                if gate_w.shape[0] == 128:
+                    gate_norms = np.linalg.norm(gate_w, axis=1)
+                elif gate_w.shape[1] == 128:
+                    gate_norms = np.linalg.norm(gate_w, axis=0)
+                else:
+                    gate_norms = np.zeros(128)
+                norm_bonus = (gate_norms / (np.max(gate_norms) + 1e-8)) * 1e-6
+                score = score + (zero_mask * norm_bonus)
+        sorted_indices = list(np.argsort(score)[::-1])
+        # Filter to make sure top N_EXPERTS are selected
+        top_experts = sorted_indices[:N_EXPERTS]
+"""
+MAPLE Profiler & Pareto Analyzer for Qwen4-35B-A3B (40 Trunk Layers, 256 Experts/Layer, Top-8 Active).
+Computes composite frequency-energy saliency scores from llama-imatrix GGUF statistics:
+  s_{e,l} = C_{e,l} * sqrt(mean_j(Sigma_{e,l,j}) + eps)
+Supports blending local broad general-purpose imatrix with Unsloth general imatrix:
+  norm(s_local) * w_local + norm(s_unsloth) * (1 - w_local)
+Also prints full Pareto call-coverage table across k' in [48, 64, 72, 80, 88, 96, 112, 128, 152, 192]
+so expert-retention vs quant-precision tradeoffs are grounded in measured routing statistics.
+"""
+import argparse
+import json
+import os
+import gguf
+import numpy as np
+def parse_beta(val: str | float) -> float:
+    if isinstance(val, (int, float)):
+        return float(val)
+    v = str(val).strip().lower()
+    if v in ("1/3", "third", "0.333", "0.3333"):
+        return 1.0 / 3.0
+    if v in ("1/2", "0.5", "half"):
+        return 0.5
+    if v in ("1", "1.0", "cum_energy", "sigma"):
+        return 1.0
+    return float(v)
+def _load_layer_stats(reader: gguf.GGUFReader, num_layers: int, n_experts: int, beta: float = 1.0 / 3.0):
+    tmap = {t.name: t for t in reader.tensors}
+    out = {}
+    for l in range(num_layers):
+        c_key = f"blk.{l}.ffn_down_exps.weight.counts"
+        s_key = f"blk.{l}.ffn_down_exps.weight.in_sum2"
+        if c_key not in tmap or s_key not in tmap:
+            raise KeyError(f"Missing imatrix tensor for layer {l}: {c_key} / {s_key}")
+        c = np.array(tmap[c_key].data, dtype=np.float64).reshape(n_experts)
+        s2 = np.array(tmap[s_key].data, dtype=np.float64).reshape(n_experts, -1)
+        sigma_bar = np.mean(s2, axis=1)
+        if abs(beta - 1.0 / 3.0) < 1e-6:
+            score = c * np.sqrt(sigma_bar + 1e-8)
+        elif abs(beta - 1.0) < 1e-6:
+            score = np.where(c > 0, sigma_bar, 0.0)
+        else:
+            e_bar = np.where(c > 0, sigma_bar / np.maximum(c, 1.0), 0.0)
+            score = np.where(c > 0, c * (np.maximum(e_bar, 0.0) ** beta), 0.0)
+        out[l] = (c, sigma_bar, score)
+    return out
+def analyze_pareto(stats_dict: dict, num_layers: int = 40, n_experts: int = 256):
+    ks = [48, 64, 72, 80, 88, 96, 112, 128, 152, 192]
+    print(f"\n=== Qwen4-35B-A3B Expert Routing Pareto Curve ({num_layers} layers x {n_experts} experts) ===")
+    print(f"{'k_kept':>6} | {'ret%':>6} | {'MAPLE_cov%':>10} | {'Freq_cov%':>10} | {'MinLayer_cov%':>13} | {'ActiveCalls_mean':>16}")
+    print("-" * 76)
+    for k in ks:
+        mcovs, fcovs, tots = [], [], []
+        for l in range(num_layers):
+            c, _, sc = stats_dict[l]
+            tot = max(float(c.sum()), 1.0)
+            tots.append(tot)
+            tm = np.argsort(-sc)[:k]
+            tf = np.argsort(-c)[:k]
+            mcovs.append(float(c[tm].sum()) / tot * 100.0)
+            fcovs.append(float(c[tf].sum()) / tot * 100.0)
+        print(
+            f"{k:6d} | {k/n_experts*100:5.1f}% | {np.mean(mcovs):9.2f}% | {np.mean(fcovs):9.2f}% | "
+#pragma once
+#include <queue>
+#include <mutex>
+#include <condition_variable>
+template <typename T>
+class ThreadSafeQueue {
+private:
+    std::queue<T> queue;
+    mutable std::mutex mutex;
+    std::condition_variable cond;
+    size_t max_size;
+public:
+    ThreadSafeQueue(size_t max_size = 1000) : max_size(max_size) {}
+    void push(T value) {
+        std::lock_guard<std::mutex> lock(mutex);
+        // Prevent memory bloat by dropping oldest items if the queue overflows
+        if (queue.size() >= max_size) {
+            queue.pop();
+        }
+        queue.push(std::move(value));
+        cond.notify_one();
+    }
+    bool pop(T& value) {
+        std::unique_lock<std::mutex> lock(mutex);
+        while (queue.empty()) {
+            cond.wait(lock);
+        }
+        value = std::move(queue.front());
+        queue.pop();
+        return true;
+    }
+    bool try_pop(T& value) {
+        std::lock_guard<std::mutex> lock(mutex);
+        if (queue.empty()) {
+            return false;
+        }
+        value = std::move(queue.front());
+        queue.pop();
+        return true;
+    }
+    bool empty() const {
+        std::lock_guard<std::mutex> lock(mutex);
+        return queue.empty();
+    }
+    size_t size() const {
+        std::lock_guard<std::mutex> lock(mutex);
+        return queue.size();
+    }
+};
+"""
+CMF v3 — corrected architecture built from reading the actual source.
+Problems found in the real codebase (model.py + solver.py):
+1. CGMP projection at every solver step (solver.py euler_step / rk4_step)
+   z = ((z-μ_z)/σ_z) * σ_c + μ_c  every step.
+   This forces z onto the context manifold at each substep, killing the ODE.
+   Gradients through σ_z blow up when z_std → 0. REMOVED.
+2. sin(z * 1000.0) * 1e-6 jitter in DeliberativeCMF training loop.
+   Present in BOTH the return_states branch and the run_deliberation closure.
+   Breaks BF16, creates periodic artefacts, non-reproducible. REMOVED.
+3. Hamiltonian Symplectic Curl: z += 0.10 * cat(delta_p, -delta_q)
+   Applied every thinking step. This is a *non-conservative* perturbation
+   that accumulates O(steps) drift. Not a real symplectic integrator.
+   REMOVED.
+4. FactualMemoryBank is O(num_anchors) soft-attention over a FIXED weight
+   matrix — identical to a dense lookup, not a streaming memory.
+   The memory is baked into weights and does not update from input.
+   Replaced with SlotMemory: fixed-capacity bank with gated writes that
+   actually learns to store and retrieve from the input stream.
+5. CGMP projection applied again at the END of each thinking step
+   (z_projected = ((z-μ)/σ)*σ_c + μ_c), then used for halt prediction
+   and as the final state. The projection state is assigned back to z,
+   accumulating manifold-projection drift across steps. REMOVED.
+6. ContinuousMeaningField iterates token-by-token (for token_idx in range(T))
+   feeding one context slice per step. This is O(T²) and prevents parallel
+   training. ParallelCMF is the correct training variant; ContinuousMeaningField
+   is only needed for true autoregressive streaming. The distinction was blurred.
+   CLARIFIED: ParallelCMF for training, StreamingCMF for inference.
+7. DeliberativeCMF halting: halt_prob used only for loss, never actually stops
+   the loop in the forward path (run_deliberation runs ALL steps regardless).
+   HaltHead now controls actual early stopping.
+8. Dynamic Attention Tempering: temperature starts at 2.0 and anneals to 0.2
+   over 1500 forward calls. This makes training non-deterministic w.r.t. step
+   count and conflates optimiser schedule with architecture behaviour. REMOVED.
+   Attention temperature is fixed at 1/sqrt(head_dim).
+9. RoPE applied to context before the solver, but NOT to queries inside the
+   anchor attention. This means relative positions are encoded in k/v but not q,
+   breaking the RoPE invariant. FIXED: RoPE applied correctly to q AND k.
+What is kept:
+  - DilatedResidualBlock encoder (it works, the gated conv is fine)
+  - UpgradedContextEncoder with optional GlobalMemoryRouter
+  - VectorField MLP structure (depth configurable)
+  - Adaptive solver step selection (logic was correct)
+  - Learned halt head (exists in DeliberativeCMF, just wasn't wired to stop loop)
+  - Gradient checkpointing hooks
+  - load_state_dict key remapping (backward compat)
+"""
+from __future__ import annotations
+import math
+from typing import Optional
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+from torch import Tensor
+from .config import CMFConfig
+#!/usr/bin/env python3
+"""
+VINS-Mono Visual-Inertial SLAM — Pure Python implementation.
+Implements the core VINS-Mono pipeline:
+  1. Feature tracking   (Lucas-Kanade optical flow on camera frames)
+  2. IMU pre-integration (midpoint Euler, bias estimation)
+  3. Sliding-window nonlinear optimization (Levenberg-Marquardt)
+  4. Marginalization    (Schur complement, oldest keyframe eviction)
+  5. Loop closure       (DBoW-style bag-of-words descriptor voting)
+Reference: Qin et al., "VINS-Mono: A Robust and Versatile Monocular
+Visual-Inertial State Estimator", IEEE T-RO 2018.
+This is a faithful algorithmic port, not a toy. It runs without ROS2 and is
+called by slam_node.py when the real C++ library is unavailable.
+"""
+from __future__ import annotations
+import time
+import math
+import numpy as np
+from collections import deque
+from dataclasses import dataclass, field
+from typing import Optional
+import cv2
+# ---------------------------------------------------------------------------
+# Data structures
+# ---------------------------------------------------------------------------
+@dataclass
+class IMUMeasurement:
+    timestamp: float
+    acc: np.ndarray   # (3,) m/s²
+    gyro: np.ndarray  # (3,) rad/s
+@dataclass
+class Feature:
+    id: int
+    px: np.ndarray          # pixel coords (2,)
+    norm: np.ndarray        # normalised camera coords (3,)
+    depth: float = -1.0     # triangulated depth
+@dataclass
+class Frame:
+    timestamp: float
+    image: Optional[np.ndarray]  # grayscale H×W uint8 (may be None in tests)
+    features: list[Feature] = field(default_factory=list)
+    pose: np.ndarray = field(default_factory=lambda: np.eye(4))  # T_world_cam
+    is_keyframe: bool = False
+    imu_preint: Optional['IMUPreintegration'] = None
+# ---------------------------------------------------------------------------
+# Camera model
+# ---------------------------------------------------------------------------
+class PinholeCamera:
+    """Simple pinhole camera with radial distortion."""
+    def __init__(self, fx=458.654, fy=457.296, cx=367.215, cy=248.375,
+                 k1=0.0, k2=0.0, width=752, height=480):
+        self.fx, self.fy = fx, fy
+        self.cx, self.cy = cx, cy
+        self.k1, self.k2 = k1, k2
+        self.width, self.height = width, height
