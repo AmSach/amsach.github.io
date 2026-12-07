@@ -2,8 +2,9 @@
 // Usage: node scripts/apply-config.mjs
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "portfolio.config.json"), "utf8"));
 
 const SLOT_SHAPE = {
@@ -76,7 +77,7 @@ for (const p of cfg.projects) {
   };
 }
 
-indexJs = indexJs.replace(/Io=(?:`[^`]*`|"[^"]*")/, () => `Io=${JSON.stringify(cfg.identity.name)}`);
+indexJs = indexJs.replace(/(?<=,)Io=(?:`[^`]*`|"[^"]*")/, () => `Io=${JSON.stringify(cfg.identity.name)}`);
 indexJs = replaceBalanced(indexJs, "Lo=[", JSON.stringify(listing));
 indexJs = replaceBalanced(indexJs, "mf={", JSON.stringify(details));
 
@@ -86,7 +87,8 @@ indexJs = indexJs
   .replace(/timeZone:(?:`[^`]*`|"[^"]*")/g, `timeZone:${JSON.stringify(cfg.identity.timezone)}`)
   .replace(/children:(?:`India`|"India"|`San Francisco, US`|"San Francisco, US")/g, `children:${JSON.stringify(cfg.identity.location)}`)
   .replace(/(e\.kind===(?:`home`|"home")\?`\$\{Io\} - )[^`]*(`)/g, `$1${cfg.identity.roleTitle}$2`)
-  .replace(/Software Engineer/g, cfg.identity.roleTitle);
+  .replace(/Software Engineer/g, cfg.identity.roleTitle)
+  .replace(/function Pi\(e=\{debug:!0\},t\)\{var n;if\(!Ci\(\)\)return;/g, `function Pi(e={debug:!0},t){return;var n;if(!Ci())return;`);
 
 fs.writeFileSync(indexJsPath, indexJs);
 console.log("updated", path.basename(indexJsPath));
@@ -110,15 +112,19 @@ const aboutObj = {
 aboutJs = replaceBalanced(aboutJs, "var h={", JSON.stringify(aboutObj));
 const label = cfg.about.contactLabel || "Email";
 aboutJs = aboutJs
-  .replace(/(?:`GitHub`|"GitHub"|`Email`|"Email")/g, JSON.stringify(label))
-  .replace(/(?:`GITHUB`|"GITHUB"|`EMAIL`|"EMAIL")/g, JSON.stringify(label.toUpperCase()));
+  .replace(/w,\{label:"Email"/, `w,{label:${JSON.stringify(label)}`)
+  .replace(/w,\{label:`X`/, `w,{label:"GitHub"`)
+  .replace(/`Send a DM ↗`/, `\`View Profile ↗\``)
+  .replace(/className:`grid w-full grid-cols-2 gap-x-12 max-md:grid-cols-\[auto_auto\] max-md:justify-start max-md:gap-x-7`/g, `className:\`grid w-full gap-x-12 max-md:justify-start max-md:gap-x-7\`,style:{gridTemplateColumns:\`minmax(0,1.75fr) minmax(0,1fr)\`}`)
+  .replace(/\{className:C,children:h\.email\}/g, `{className:C,style:{fontSize:\`clamp(14px,1.2vw,18px)\`},children:h.email}`)
+  .replace(/\{className:C,children:S\}/g, `{className:C,style:{fontSize:\`clamp(14px,1.2vw,18px)\`},children:S}`);
 
 fs.writeFileSync(aboutJsPath, aboutJs);
 console.log("updated", path.basename(aboutJsPath));
 
 // 3. Update index.html
 let html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-html = html.replace(/<title>[^<]*<\/title>/, `<title>${cfg.identity.name} — ${cfg.identity.roleTitle}</title>`);
+html = html.replace(/<title>[^<]*<\/title>/, `<title>${cfg.identity.name} - ${cfg.identity.roleTitle}</title>`);
 html = html.replace(/<meta name="robots" content="noindex,nofollow">\s*/g, "");
 html = html.replace(/<div style="position:fixed;left:50%;bottom:4px;.*?PRIVATE STUDY COPY.*?<\/div>\s*/gs, "");
 fs.writeFileSync(path.join(ROOT, "index.html"), html);

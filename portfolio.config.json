@@ -1,74 +1,136 @@
 {
   "identity": {
-    "name": "Alex Rivera",
-    "roleTitle": "Software Engineer",
-    "domain": "alexrivera.dev",
-    "location": "San Francisco, US",
-    "timezone": "America/Los_Angeles"
+    "name": "Aman Sachan",
+    "roleTitle": "Systems & Edge AI Researcher",
+    "domain": "amsach.github.io",
+    "location": "India",
+    "timezone": "Asia/Kolkata"
   },
   "about": {
-    "headline": "Systems, developer tools, and open source.",
-    "intro": "Find me on GitHub or reach out directly.",
+    "headline": "If the hardware says it won't fit, I rewrite the math until it flies.",
+    "intro": "117 public repos ranked hardest-first, 182 upstream open-source PRs across core runtimes, and working binaries.",
     "bio": [
-      "I'm a systems and full-stack engineer focused on high-performance developer tools, distributed storage engines, and interactive web experiences."
+      "I build things people say are mathematically impossible on consumer hardware: slicing 35B MoE parameters into a 6 GB laptop RTX 4050 (MAPLE w/ Qwen4 integrated, 45-101 tok/s), writing dual-lane division-free SIMD range coders that outrun Zstd L22 and Brotli-11 (Middleout-Lattice, 378.7 MB/s decode, 7.180 Weissman), shipping a full 3D Survival FPS game engine in a 400 KB zero-framework pure C++ executable, and hitting sub-100ms semantic voxel SLAM on Jetson Nano.",
+      "Across open source, I have authored 182 external pull requests (59 merged across 53 repos, 65 open, 58 submitted) touching everything from math kernels and static analysis to editors, kernels, and C/Rust/Go toolchains: tensorflow/tensorflow (#117023 MERGED), microsoft/vscode (#313804 OPEN), rmartin16/qbittorrent-api (#627-#628 MERGED), Chuyu-Team/Dism-Multi-language (#1185 MERGED), thepowersgang/mrustc (#413 MERGED), openags/paper-search-mcp (#72 & #85 MERGED), semgrep/semgrep (#11670 OPEN), airbnb/lottie-web (#3203 OPEN), golang/tools (#645 OPEN), bugsink/bugsink (#382 MERGED), plus upstream patches submitted to redis/redis (#15117), kubernetes/kubernetes (#138609), golang/go (#78988), nodejs/node (#63004), rust-lang/rust (#155862), python/cpython (#149042), openssl/openssl (#30992), BerriAI/litellm (#28738), and run-llama/llama_index (#22067).",
+      "On the domain & strategy side, I study Business Analytics at IIFT Kakinada and lead consulting at 180 Degrees Consulting, shipping the Defence Space Agency iDEX PRIME X #9 Rs 10Cr orbital contingency simulator (DefSpace), C++20 lock-free HFT arbitrage engines, and national podium hardware builds at IIT Bombay Techfest, IIT Kanpur Techkriti, ISRO Antariksh, IIM Bangalore, and IIM Indore."
     ],
-    "availability": "Senior Software Engineer at CloudScale",
+    "availability": "IIFT Kakinada · Open Source Systems & Edge AI",
     "contactLabel": "Email",
-    "contactValue": "hello@alexrivera.dev",
+    "contactValue": "amansachan92905@gmail.com",
     "links": [
-      ["GitHub", "https://github.com/alexrivera"],
-      ["LinkedIn", "https://www.linkedin.com/in/alexrivera"]
+      ["GitHub", "https://github.com/AmSach"],
+      ["Neovim Index (117)", "https://amsach.github.io/site/"],
+      ["MAPLE Paper & Site", "https://amsach.github.io/maple/"],
+      ["HuggingFace", "https://huggingface.co/AmSach"],
+      ["Google Scholar", "https://scholar.google.com/citations?user=dfgiWLYAAAAJ&hl=en"],
+      ["LinkedIn", "https://www.linkedin.com/in/theamansachan"],
+      ["Zenodo DOI", "https://doi.org/10.5281/zenodo.24344372"],
+      ["Kaggle DOI", "https://doi.org/10.34740/KAGGLE/M/786779"]
     ],
-    "scope": ["Systems", "WebGL", "Tooling", "Open Source"],
+    "scope": [
+      "Sub-2-BPW MoE Compression",
+      "SIMD Entropy Coders",
+      "C++20 HFT & 3D Engines",
+      "ROS2 & Drone SLAM",
+      "Neural ODE LLMs",
+      "Upstream OSS Compilers & Tools"
+    ],
     "blocks": [
-      ["Stack", ["Rust", "TypeScript", "Go", "Three.js", "WebAssembly"]],
-      ["Experience", ["CloudScale", "DevFlow", "OpenTrace"]]
+      [
+        "Core Stack",
+        ["C++20 / AVX2 / Win32", "Python / PyTorch / CUDA", "GGUF / llama.cpp", "ROS2 / Nav2 / VINS-Mono", "TypeScript / WebGL / Redis"]
+      ],
+      [
+        "Merged OSS PRs (59)",
+        [
+          "tensorflow/tensorflow #117023 (201k*) - float64 complex_abs underflow fix",
+          "Chuyu-Team/Dism-Multi-language #1185 (20.9k*) - Windows servicing UI",
+          "openags/paper-search-mcp #72 & #85 (3.3k*) - Semantic Scholar & IACR",
+          "thepowersgang/mrustc #413 (2.6k*) - Alt Rust C++ compiler scripts",
+          "bugsink/bugsink #382 (2.2k*) & kaanozhan/Frame #58 (XSS security)",
+          "rmartin16/qbittorrent-api #627 & #628 - qBittorrent Python client fixes",
+          "autokey/autokey #1168, pybreaker #106, PyrateLimiter #280, wustho/epr #70"
+        ]
+      ],
+      [
+        "Open PRs (65) & Showcases",
+        [
+          "microsoft/vscode #313804 (195k*) - Chat markdown fragment link resolver",
+          "airbnb/lottie-web #3203 (32.8k*) - Web worker DataManager null safety",
+          "semgrep/semgrep #11670 (18.2k*) - Go GORM SQL injection taint rule",
+          "golang/tools #645 (8.0k*) - gopls ExtractToNewFile bounds crash guard",
+          "nteract/papermill #879 (6.5k*) & huggingface/lighteval #1236 (2.6k*)",
+          "ggml-org/llama.cpp #31894 - Sub-5GB Gemma4 & DeepSeek in-VRAM showcase"
+        ]
+      ],
+      [
+        "Flagship Submitted PRs (58)",
+        [
+          "golang/go #78988 & #78970 (139k*) - net/mail O(n^2) fix & SplitHostPort",
+          "kubernetes/kubernetes #138609 (129k*) - uint32 max UID/GID validation",
+          "nodejs/node #63004 & #62987 (123k*) - Http2ServerResponse stream getters",
+          "rust-lang/rust #155862 (122k*) - rustc SSA range propagation ICE fix",
+          "python/cpython #149042 & #149039 (78k*) - http.cookies linear regex",
+          "redis/redis #15117 (78k*) - RDB streamFreeNACK explicit NULL guard",
+          "openssl/openssl #30992 (31.7k*) - ossl_sm2_encrypt BN_CTX teardown",
+          "BerriAI/litellm #28738 (64.6k*) & run-llama/llama_index #22067 (53k*)"
+        ]
+      ],
+      [
+        "Recognition & Podiums",
+        [
+          "Zenodo DOI 10.5281/zenodo.24344372 & Kaggle DOI 10.34740/KAGGLE/M/786779",
+          "Show HN #50463281 | Defence Space Agency iDEX PRIME X #9 (Rs 10Cr Grant)",
+          "IIT Bombay Techfest Runner-Up | IIT Kanpur Techkriti 2nd Runner-Up",
+          "ISRO Antariksh Top-50 | IIM Bangalore & IIM Indore National Finalist"
+        ]
+      ]
     ]
   },
   "projects": [
     {
       "slot": "btq",
-      "title": "PulseDB",
-      "kind": "Open source",
-      "headline": "Sub-millisecond embedded time-series storage.",
-      "desc": "An embedded time-series storage engine written in Rust with vectorized compression, memory-mapped segments, and a zero-allocation query iterator.",
-      "role": "Creator & Maintainer",
-      "tags": ["Rust", "Storage", "SIMD"],
-      "captions": ["Engine", "Benchmarks"],
-      "url": "https://github.com/alexrivera/pulsedb"
+      "title": "MAPLE",
+      "kind": "65* // Sub-2-BPW MoE",
+      "headline": "MAPLE (+ qwen4/): 35B MoEs in 6GB VRAM at 101 tok/s.",
+      "desc": "Structural GGUF binary surgery with Hessian imatrix saliency. Shrinks DeepSeek-V2-Lite to 4.50 GiB (101.08 tok/s), Gemma 4 26B to 4.75 GB (52.13 tok/s), and Qwen4-35B-A3B (qwen4/) to 5.96 GB hitting 94% ARC-C.",
+      "role": "Lead Creator",
+      "tags": ["PyTorch", "GGUF", "CUDA"],
+      "captions": ["Binary MoE Surgery", "Qwen4 + RTX 4050 Evals"],
+      "url": "https://github.com/AmSach/maple"
     },
     {
       "slot": "shield-tower",
-      "title": "TermFlow",
-      "kind": "Tooling",
-      "headline": "Orchestrate local services from one manifest.",
-      "desc": "A fast terminal multiplexer and task runner with live dependency graphs, automatic port conflict detection, and structured log filtering.",
-      "role": "Creator",
-      "tags": ["Go", "CLI", "Linux"],
-      "captions": ["Graph", "Logs"],
-      "url": "https://github.com/alexrivera/termflow"
+      "title": "Middleout",
+      "kind": "7.18 Weissman // C++",
+      "headline": "Middleout-Lattice: SIMD WaveRC-2 vs Zstd & Brotli.",
+      "desc": "Pure C++ entropy coder using dual-lane division-free WaveRC-2, branchless MTF-1, and Linear SA-IS. Hits 19.68 ms (5.03x) on Canterbury at 378.7 MB/s decode and 7.180 Weissman on meshes, plus KVQuant & BitForge.",
+      "role": "Systems Architect",
+      "tags": ["C++", "AVX2 SIMD", "Win32"],
+      "captions": ["WaveRC-2 Engine", "Weissman Leaderboard"],
+      "url": "https://github.com/AmSach/middleout-lattice"
     },
     {
       "slot": "bynar",
-      "title": "TraceKit",
-      "kind": "Web app",
-      "headline": "Zero-overhead OpenTelemetry trace viewer.",
-      "desc": "Inspect distributed traces, flamegraphs, and critical paths directly in the browser from JSONL trace dumps with no backend required.",
-      "role": "Lead Engineer",
-      "tags": ["TypeScript", "Canvas", "OTel"],
-      "captions": ["Flamegraph", "Spans"],
-      "url": "https://github.com/alexrivera/tracekit"
+      "title": "VoxelNav",
+      "kind": "32* // ROS2 & SLAM",
+      "headline": "VoxelNav + GhostPilot: Sub-100ms ROS2 Drone SLAM.",
+      "desc": "C++17 ROS2 Nav2 semantic 3D voxel costmap under 100ms on Jetson Nano, paired with GhostPilot (VINS-Mono + LLM missions). Podiumed at IIT Bombay Techfest, IIT Kanpur Techkriti, and ISRO Antariksh Top-50.",
+      "role": "Hardware & Autonomy Lead",
+      "tags": ["C++17", "ROS2", "VINS-Mono"],
+      "captions": ["Semantic Costmap", "VINS-Mono Autonomy"],
+      "url": "https://github.com/AmSach/voxelnav"
     },
     {
       "slot": "map",
-      "title": "SchemaSync",
-      "kind": "CI / DB",
-      "headline": "Catch risky database migrations in CI.",
-      "desc": "Automated migration analyzer that parses SQL and ORM diffs, simulates lock contention, and posts safety reports on pull requests.",
-      "role": "Author",
-      "tags": ["Python", "PostgreSQL", "CI"],
-      "captions": ["Diff", "Report"],
-      "url": "https://github.com/alexrivera/schemasync"
+      "title": "All 117 Systems",
+      "kind": "400KB C++ & Defense",
+      "headline": "Attempt3D (400KB C++), CMF Neural ODE & 117 Repos.",
+      "desc": "Full archive: attempt-3d-engine (3D FPS game in 400 KB C++ Win32), CMF-Infinity (Neural ODE LLM), LatencyEngine (C++20 lock-free HFT), DefSpace (iDEX PRIME X #9 Rs 10Cr), SOS, and 110+ builds.",
+      "role": "Full Catalog Index",
+      "tags": ["Pure C++", "C++20 HFT", "117 Systems"],
+      "captions": ["Systems Frontier", "Open Complete Neovim Catalog"],
+      "url": "https://amsach.github.io/site/"
     }
   ]
 }
