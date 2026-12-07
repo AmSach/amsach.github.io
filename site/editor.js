@@ -356,7 +356,7 @@ function aboutSpec() {
           fact("followers", snapshot.followers),
           fact("stars", snapshot.stars.total, [[`  own ${fmt(snapshot.stars.own)} · top 16 on wheel · ${childrenOf("more").length} in more/`, "t-dim"]]),
           fact("repos", snapshot.stars.repositoryCount, [["  public non-fork systems ranked by complexity", "t-dim"]]),
-          fact("oss", content.oss?.mergedCount || 59, [["  merged PRs (tensorflow, Dism++, paper-search) · " + (content.oss?.openCount || 65) + " open (vscode)", "t-dim"]]),
+          fact("oss", content.oss?.totalCount || 182, [[`  ${content.oss?.mergedCount || 59} merged (tensorflow, qbittorrent-api) · ${content.oss?.openCount || 65} open (vscode) · ${content.oss?.submittedCount || 58} submitted (redis, k8s, go, rust, cpython)`, "t-dim"]]),
           fact("contribs", snapshot.contributions.total, [[`  ${snapshot.contributions.from} → ${snapshot.contributions.to}`, "t-dim"]]),
         ],
       },
@@ -470,7 +470,7 @@ function workSpec() {
 }
 
 function ossSpec() {
-  const oss = content.oss || { merged: [], open: [], mergedCount: 0, openCount: 0, reposCount: 0 };
+  const oss = content.oss || { merged: [], open: [], submitted: [], mergedCount: 0, openCount: 0, submittedCount: 0, totalCount: 0, reposCount: 0 };
   const starFmt = (s) => (s >= 1000 ? `${(s / 1000).toFixed(1)}k*` : s ? `${s}*` : "-");
   const prLines = (prs, badge) =>
     prs.flatMap((pr) => [
@@ -478,7 +478,8 @@ function ossSpec() {
       { segments: [["        "], [pr.title || ""]], className: "t-hang" },
     ]);
   const topMerged = (oss.merged || []).slice(0, 16);
-  const topOpen = (oss.open || []).slice(0, 10);
+  const topOpen = (oss.open || []).slice(0, 8);
+  const topSubmitted = (oss.submitted || []).slice(0, 16);
   return {
     cwd: "~/oss",
     branch: null,
@@ -486,13 +487,15 @@ function ossSpec() {
       {
         cmd: "fetch oss/",
         out: [
-          fact("merged", oss.mergedCount || (oss.merged || []).length, [[`  across ${oss.reposCount || 0} upstream repos (sorted by repo fame)`, "t-dim"]]),
-          fact("open", oss.openCount || (oss.open || []).length, [["  active upstream PRs (vscode, lottie-web, semgrep, gopls)", "t-dim"]]),
+          fact("merged", oss.mergedCount || 59, [[`  across ${oss.reposCount || 53} repos (tensorflow, Dism++, qbittorrent-api, mrustc)`, "t-dim"]]),
+          fact("open", oss.openCount || 65, [["  active upstream PRs (microsoft/vscode, lottie-web, semgrep, gopls)", "t-dim"]]),
+          fact("submitted", oss.submittedCount || 58, [["  flagship patches (golang/go, kubernetes, redis, rust, node, cpython, openssl)", "t-dim"]]),
         ],
       },
-      { cmd: "git log --sort=stars merged/ | head -n 16", out: prLines(topMerged, "MERGED") },
-      { cmd: "git log --sort=stars open/ | head -n 10", out: prLines(topOpen, "OPEN") },
-      { cmd: "open github.com/AmSach#upstream-open-source-sorted-by-repo-scale", link: { text: `full ledger of ${oss.mergedCount || 59} merged + ${oss.openCount || 65} open PRs`, href: "https://github.com/AmSach#upstream-open-source-sorted-by-repo-scale" } },
+      { cmd: "git log --sort=stars merged/", out: prLines(topMerged, "MERGED") },
+      { cmd: "git log --sort=stars open/", out: prLines(topOpen, "OPEN") },
+      { cmd: "git log --sort=stars submitted/", out: prLines(topSubmitted, "SUBMITTED") },
+      { cmd: "open github.com/AmSach#upstream-open-source-contributions", link: { text: `full ledger of ${oss.totalCount || 182} upstream PRs on GitHub`, href: "https://github.com/AmSach" } },
     ],
   };
 }

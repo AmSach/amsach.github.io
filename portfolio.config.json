@@ -9,7 +9,7 @@
     "storagePrefix": "amsach"
   },
   "about": {
-    "bio": "I build things that usually refuse to fit where I run them: 35B MoE models in 6 GB VRAM (MAPLE w/ Qwen4 integrated), C++/SIMD range coders, 100ms ROS2 voxel SLAM, C++20 arbitrage engines, continuous meaning field LLMs, and orbital sims (DefSpace iDEX #9). 117 public repos ranked hardest-first, 59 merged upstream PRs (tensorflow, Dism++, paper-search-mcp) and 65 open PRs (vscode, semgrep, lottie-web, gopls).",
+    "bio": "I build things that usually refuse to fit where I run them: 35B MoE models in 6 GB VRAM (MAPLE w/ Qwen4 integrated), C++/SIMD range coders, 100ms ROS2 voxel SLAM, C++20 arbitrage engines, continuous meaning field LLMs, and orbital sims (DefSpace iDEX #9). 117 public repos ranked hardest-first, 182 upstream PRs (59 merged, 65 open, 58 submitted) across tensorflow, vscode, redis, kubernetes, go, rust, cpython, openssl, and qbittorrent-api.",
     "extra": "IIFT Kakinada \u00b7 Open Source Systems \u00b7 India"
   },
   "links": [
@@ -3752,6 +3752,8 @@
   "oss": {
     "mergedCount": 59,
     "openCount": 65,
+    "submittedCount": 58,
+    "totalCount": 182,
     "reposCount": 53,
     "merged": [
       {
@@ -3776,14 +3778,6 @@
         "title": "fix: remove leftover debug print() calls in UnityLauncher.rebuild_menu",
         "url": "https://github.com/autokey/autokey/pull/1168",
         "stars": 3912,
-        "language": "Python"
-      },
-      {
-        "repo": "openags/paper-search-mcp",
-        "number": 72,
-        "title": "fix: handle None fieldsOfStudy in Semantic Scholar parser",
-        "url": "https://github.com/openags/paper-search-mcp/pull/72",
-        "stars": 3273,
         "language": "Python"
       },
       {
@@ -3884,14 +3878,6 @@
       },
       {
         "repo": "rmartin16/qbittorrent-api",
-        "number": 627,
-        "title": "fix: correct syntax errors in code examples in behavior&configuration.rst",
-        "url": "https://github.com/rmartin16/qbittorrent-api/pull/627",
-        "stars": 518,
-        "language": "Python"
-      },
-      {
-        "repo": "rmartin16/qbittorrent-api",
         "number": 628,
         "title": "fix: correct copy-paste docstring error in rss_move_item",
         "url": "https://github.com/rmartin16/qbittorrent-api/pull/628",
@@ -3913,318 +3899,6 @@
         "url": "https://github.com/zzarcon/default-passive-events/pull/62",
         "stars": 364,
         "language": "JavaScript"
-      },
-      {
-        "repo": "bajankristof/nedb-promises",
-        "number": 81,
-        "title": "fix: reference correct local variable in Cursor TypeError message",
-        "url": "https://github.com/bajankristof/nedb-promises/pull/81",
-        "stars": 299,
-        "language": "JavaScript"
-      },
-      {
-        "repo": "beeware/bugjar",
-        "number": 36,
-        "title": "fix: respect -p/--port option in both main.py and net.py",
-        "url": "https://github.com/beeware/bugjar/pull/36",
-        "stars": 256,
-        "language": "Python"
-      },
-      {
-        "repo": "xcc-zach/xtalk",
-        "number": 67,
-        "title": "fix: use modern Starlette TemplateResponse signature in sample app",
-        "url": "https://github.com/xcc-zach/xtalk/pull/67",
-        "stars": 250,
-        "language": "Python"
-      },
-      {
-        "repo": "franc6/ics_calendar",
-        "number": 272,
-        "title": "fix: replace bare except with except Exception",
-        "url": "https://github.com/franc6/ics_calendar/pull/272",
-        "stars": 202,
-        "language": "Python"
-      },
-      {
-        "repo": "projectdiscovery/utils",
-        "number": 744,
-        "title": "fix: use correct env var names in memguardian init",
-        "url": "https://github.com/projectdiscovery/utils/pull/744",
-        "stars": 142,
-        "language": "Go"
-      },
-      {
-        "repo": "github/annotated-logger",
-        "number": 141,
-        "title": "fix: correct post_call TypeVar in annotate_logs overload + docstring typos",
-        "url": "https://github.com/github/annotated-logger/pull/141",
-        "stars": 101,
-        "language": "Python"
-      },
-      {
-        "repo": "whiteout-project/bot",
-        "number": 88,
-        "title": "fix: replace bare except clauses with except Exception",
-        "url": "https://github.com/whiteout-project/bot/pull/88",
-        "stars": 96,
-        "language": "Python"
-      },
-      {
-        "repo": "Adya84/ha-world-cup-2026",
-        "number": 78,
-        "title": "fix(sensor): handle missing/None score dict in full_time_score",
-        "url": "https://github.com/Adya84/ha-world-cup-2026/pull/78",
-        "stars": 93,
-        "language": "Python"
-      },
-      {
-        "repo": "Adya84/ha-world-cup-2026",
-        "number": 81,
-        "title": "fix(coordinator): update met.no User-Agent to current manifest version",
-        "url": "https://github.com/Adya84/ha-world-cup-2026/pull/81",
-        "stars": 93,
-        "language": "Python"
-      },
-      {
-        "repo": "nautobot/nautobot-app-ssot",
-        "number": 1202,
-        "title": "fix(infoblox): pass *args **kwargs cleanly to super().run() to avoid TypeError",
-        "url": "https://github.com/nautobot/nautobot-app-ssot/pull/1202",
-        "stars": 63,
-        "language": "Python"
-      },
-      {
-        "repo": "voc0der/ytdl-material",
-        "number": 236,
-        "title": "fix: correct null check logic in Telegram request handler",
-        "url": "https://github.com/voc0der/ytdl-material/pull/236",
-        "stars": 58,
-        "language": "JavaScript"
-      },
-      {
-        "repo": "dwdyer/familytree",
-        "number": 72,
-        "title": "fix: replace print(e) with logger.exception in Location.save",
-        "url": "https://github.com/dwdyer/familytree/pull/72",
-        "stars": 52,
-        "language": "Python"
-      },
-      {
-        "repo": "KTS-o7/better_bing_image_downloader",
-        "number": 35,
-        "title": "fix: include manifest_path in Result.__repr__ (issue #34)",
-        "url": "https://github.com/KTS-o7/better_bing_image_downloader/pull/35",
-        "stars": 51,
-        "language": "Python"
-      },
-      {
-        "repo": "juanmanueldaza/linkedin2md",
-        "number": 44,
-        "title": "fix: escape pipe and newline in markdown table cells (#40)",
-        "url": "https://github.com/juanmanueldaza/linkedin2md/pull/44",
-        "stars": 51,
-        "language": "Python"
-      },
-      {
-        "repo": "cneud/alto-tools",
-        "number": 31,
-        "title": "fix: handle ET.ParseError and unknown namespace in alto_parse",
-        "url": "https://github.com/cneud/alto-tools/pull/31",
-        "stars": 50,
-        "language": "Python"
-      },
-      {
-        "repo": "Saigesp/json-translate",
-        "number": 41,
-        "title": "fix: rename DEELP_SUPPORTED_LANGS typo to DEEPL_SUPPORTED_LANGS",
-        "url": "https://github.com/Saigesp/json-translate/pull/41",
-        "stars": 49,
-        "language": "Python"
-      },
-      {
-        "repo": "Saigesp/json-translate",
-        "number": 42,
-        "title": "fix: correct specifig typo to specific in docstrings",
-        "url": "https://github.com/Saigesp/json-translate/pull/42",
-        "stars": 49,
-        "language": "Python"
-      },
-      {
-        "repo": "Suhani1234-5/TourEase",
-        "number": 430,
-        "title": "fix: add auth middleware and ownership checks to review API routes",
-        "url": "https://github.com/Suhani1234-5/TourEase/pull/430",
-        "stars": 45,
-        "language": "JavaScript"
-      },
-      {
-        "repo": "MakiDevelop/VirtualMe",
-        "number": 4,
-        "title": "fix: count unique source questions for triangulation, not turns",
-        "url": "https://github.com/MakiDevelop/VirtualMe/pull/4",
-        "stars": 28,
-        "language": "Python"
-      },
-      {
-        "repo": "Troptrap/MoneyPrinter-Enhanced",
-        "number": 38,
-        "title": "fix: remove duplicate API call in generate_metadata",
-        "url": "https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/38",
-        "stars": 20,
-        "language": "Python"
-      },
-      {
-        "repo": "Troptrap/MoneyPrinter-Enhanced",
-        "number": 40,
-        "title": "fix: convert exception to string before colored() in search.py",
-        "url": "https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/40",
-        "stars": 20,
-        "language": "Python"
-      },
-      {
-        "repo": "Troptrap/MoneyPrinter-Enhanced",
-        "number": 41,
-        "title": "fix docker: use bookworm instead of deprecated buster base image",
-        "url": "https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/41",
-        "stars": 20,
-        "language": "Python"
-      },
-      {
-        "repo": "multiformats/py-multihash",
-        "number": 59,
-        "title": "fix: correct broken format string in decode() TypeError message",
-        "url": "https://github.com/multiformats/py-multihash/pull/59",
-        "stars": 17,
-        "language": "Python"
-      },
-      {
-        "repo": "catull/calendariale",
-        "number": 672,
-        "title": "fix: correct htts typos to https in package.json URLs",
-        "url": "https://github.com/catull/calendariale/pull/672",
-        "stars": 17,
-        "language": "TypeScript"
-      },
-      {
-        "repo": "Young-TW/yush",
-        "number": 48,
-        "title": "fix(shell): decode waitpid() status in exec_file (issue #40)",
-        "url": "https://github.com/Young-TW/yush/pull/48",
-        "stars": 15,
-        "language": "C++"
-      },
-      {
-        "repo": "moehrem/DiveraControl",
-        "number": 129,
-        "title": "fix: handle dict sorting in _get_alarm_data to prevent KeyError",
-        "url": "https://github.com/moehrem/DiveraControl/pull/129",
-        "stars": 14,
-        "language": "Python"
-      },
-      {
-        "repo": "aditiraj2006/KrishiSetu",
-        "number": 126,
-        "title": "fix: add null safety checks for firebaseUser.email",
-        "url": "https://github.com/aditiraj2006/KrishiSetu/pull/126",
-        "stars": 13,
-        "language": "TypeScript"
-      },
-      {
-        "repo": "toolsforexperiments/instrumentserver",
-        "number": 142,
-        "title": "fix: raise descriptive error for empty/comments-only config files (#139)",
-        "url": "https://github.com/toolsforexperiments/instrumentserver/pull/142",
-        "stars": 13,
-        "language": "Python"
-      },
-      {
-        "repo": "brufino/paint_by_numbers",
-        "number": 2,
-        "title": "fix: convert set to list before random.sample in segmentation loop",
-        "url": "https://github.com/brufino/paint_by_numbers/pull/2",
-        "stars": 9,
-        "language": "Python"
-      },
-      {
-        "repo": "ryanfroese/homebridge-smartcielo",
-        "number": 11,
-        "title": "fix: prevent UnhandledPromiseRejection from crashing the child bridge (#10)",
-        "url": "https://github.com/ryanfroese/homebridge-smartcielo/pull/11",
-        "stars": 7,
-        "language": "TypeScript"
-      },
-      {
-        "repo": "blaspat/hermes-node-plugin",
-        "number": 22,
-        "title": "fix: TokenStore.validate() leaks OSError from best-effort last_used_at write",
-        "url": "https://github.com/blaspat/hermes-node-plugin/pull/22",
-        "stars": 5,
-        "language": "Python"
-      },
-      {
-        "repo": "jweber93/tv-calibration",
-        "number": 356,
-        "title": "fix: show every predicted setting's reason and collapse AI Assistant by default",
-        "url": "https://github.com/jweber93/tv-calibration/pull/356",
-        "stars": 5,
-        "language": "Python"
-      },
-      {
-        "repo": "ByteJoseph/wormhole",
-        "number": 2,
-        "title": "fix: correct typo 'recieve' to 'receive' in README",
-        "url": "https://github.com/ByteJoseph/wormhole/pull/2",
-        "stars": 2,
-        "language": "Rust"
-      },
-      {
-        "repo": "inference-gateway/infer-action",
-        "number": 100,
-        "title": "fix(recover): retry push after pull --rebase on non-fast-forward rejection",
-        "url": "https://github.com/inference-gateway/infer-action/pull/100",
-        "stars": 2,
-        "language": "TypeScript"
-      },
-      {
-        "repo": "TobiasGlaubach/pydocmaker",
-        "number": 11,
-        "title": "fix: pass merged template_params to backend renderers in to_html and to_tex",
-        "url": "https://github.com/TobiasGlaubach/pydocmaker/pull/11",
-        "stars": 1,
-        "language": "Python"
-      },
-      {
-        "repo": "aikitori/node-red-contrib-energy-charts",
-        "number": 2,
-        "title": "fix: ReferenceError in catch block when error response is undefined",
-        "url": "https://github.com/aikitori/node-red-contrib-energy-charts/pull/2",
-        "stars": 0,
-        "language": "HTML"
-      },
-      {
-        "repo": "AkashNegi1/CreatorLensAI",
-        "number": 5,
-        "title": "fix(rag): tolerate LLM citation drift in parseChunkCitations",
-        "url": "https://github.com/AkashNegi1/CreatorLensAI/pull/5",
-        "stars": 0,
-        "language": "TypeScript"
-      },
-      {
-        "repo": "sulthonzh/git-bulk",
-        "number": 8,
-        "title": "fix: include root directory itself in repo discovery",
-        "url": "https://github.com/sulthonzh/git-bulk/pull/8",
-        "stars": 0,
-        "language": "JavaScript"
-      },
-      {
-        "repo": "LunchBox951/Plex-Management",
-        "number": 20,
-        "title": "fix(grab): reset stale progress and seed_ratio when reusing a terminal row (closes #16)",
-        "url": "https://github.com/LunchBox951/Plex-Management/pull/20",
-        "stars": 0,
-        "language": "Python"
       }
     ],
     "open": [
@@ -4307,117 +3981,135 @@
         "url": "https://github.com/kartograph/kartograph.py/pull/131",
         "stars": 994,
         "language": "Python"
-      },
+      }
+    ],
+    "submitted": [
       {
-        "repo": "pompelmi/pompelmi",
-        "number": 191,
-        "title": "fix: expose types via the exports map so TS consumers can resolve them (#190)",
-        "url": "https://github.com/pompelmi/pompelmi/pull/191",
-        "stars": 681,
-        "language": "JavaScript"
-      },
-      {
-        "repo": "pompelmi/pompelmi",
-        "number": 192,
-        "title": "fix(ClamdScanner): strip null terminator from clamd response (#189)",
-        "url": "https://github.com/pompelmi/pompelmi/pull/192",
-        "stars": 681,
-        "language": "JavaScript"
-      },
-      {
-        "repo": "codecaution/Awesome-Mixture-of-Experts-Papers",
-        "number": 20,
-        "title": "Add MAPLE: Manifold-Activated Pruning of Latent Experts for Sub-2-BPW Mixture-of-Experts Language Models",
-        "url": "https://github.com/codecaution/Awesome-Mixture-of-Experts-Papers/pull/20",
-        "stars": 672,
-        "language": ""
-      },
-      {
-        "repo": "memoiry/Awesome-model-compression-and-acceleration",
-        "number": 10,
-        "title": "Add MAPLE: Manifold-Activated Pruning of Latent Experts for Sub-2-BPW Mixture-of-Experts Language Models",
-        "url": "https://github.com/memoiry/Awesome-model-compression-and-acceleration/pull/10",
-        "stars": 664,
-        "language": ""
-      },
-      {
-        "repo": "pimutils/todoman",
-        "number": 608,
-        "title": "fix: eliminate double space when priority is not set",
-        "url": "https://github.com/pimutils/todoman/pull/608",
-        "stars": 604,
+        "repo": "practical-tutorials/project-based-learning",
+        "number": 851,
+        "title": "fix: replace dead TowardsDataScience link with working GeeksforGeeks tutorial",
+        "url": "https://github.com/practical-tutorials/project-based-learning/pull/851",
+        "stars": 291135,
         "language": "Python"
       },
       {
-        "repo": "dyc3/opentogethertube",
-        "number": 2020,
-        "title": "fix: update Tubi info extractor to work with Tubi's new React Query API format",
-        "url": "https://github.com/dyc3/opentogethertube/pull/2020",
-        "stars": 590,
+        "repo": "NousResearch/hermes-agent",
+        "number": 19483,
+        "title": "fix(pairing): handle None values in list output (closes #7392)",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/19483",
+        "stars": 268849,
+        "language": "Python"
+      },
+      {
+        "repo": "tensorflow/tensorflow",
+        "number": 117021,
+        "title": "fix keras backend: avoid catastrophic cancellation in elu for small negative inputs",
+        "url": "https://github.com/tensorflow/tensorflow/pull/117021",
+        "stars": 201431,
+        "language": "C++"
+      },
+      {
+        "repo": "microsoft/vscode",
+        "number": 313262,
+        "title": "test: add test cases for fragment-only markdown links",
+        "url": "https://github.com/microsoft/vscode/pull/313262",
+        "stars": 195535,
         "language": "TypeScript"
       },
       {
-        "repo": "frost-beta/sisi",
-        "number": 8,
-        "title": "fix: escape user-controlled query in HTML title to prevent injection",
-        "url": "https://github.com/frost-beta/sisi/pull/8",
-        "stars": 579,
-        "language": "TypeScript"
+        "repo": "golang/go",
+        "number": 78988,
+        "title": "net/mail: fix O(n\u00b2) quadratic string concat in consumePhrase (CVE-2026-42499)",
+        "url": "https://github.com/golang/go/pull/78988",
+        "stars": 139561,
+        "language": "Go"
       },
       {
-        "repo": "snyk-labs/nodejs-goof",
-        "number": 1605,
-        "title": "fix: replace hardcoded secret token with env var or crypto-random fallback",
-        "url": "https://github.com/snyk-labs/nodejs-goof/pull/1605",
-        "stars": 549,
+        "repo": "kubernetes/kubernetes",
+        "number": 138609,
+        "title": "fix: allow UID/GID values up to uint32 max (0xffffffff)",
+        "url": "https://github.com/kubernetes/kubernetes/pull/138609",
+        "stars": 129001,
+        "language": "Go"
+      },
+      {
+        "repo": "nodejs/node",
+        "number": 63004,
+        "title": "http2: add writableObjectMode and writableNeedDrain getters to Http2ServerResponse",
+        "url": "https://github.com/nodejs/node/pull/63004",
+        "stars": 123658,
         "language": "JavaScript"
       },
       {
-        "repo": "ottowayi/pycomm3",
-        "number": 337,
-        "title": "fix: use _len instead of _length in Array.decode range()",
-        "url": "https://github.com/ottowayi/pycomm3/pull/337",
-        "stars": 532,
+        "repo": "rust-lang/rust",
+        "number": 155862,
+        "title": "fix: avoid panic in SSA range propagation when assert target is self-dominating",
+        "url": "https://github.com/rust-lang/rust/pull/155862",
+        "stars": 122527,
+        "language": "Rust"
+      },
+      {
+        "repo": "microsoft/TypeScript",
+        "number": 63444,
+        "title": "fix: remove grammatically incorrect 'the' before x in Math.sign JSDoc",
+        "url": "https://github.com/microsoft/TypeScript/pull/63444",
+        "stars": 112014,
+        "language": "Go"
+      },
+      {
+        "repo": "denoland/deno",
+        "number": 33632,
+        "title": "fix(ext/node): Module.require error types to match Node.js",
+        "url": "https://github.com/denoland/deno/pull/33632",
+        "stars": 109149,
+        "language": "Rust"
+      },
+      {
+        "repo": "python/cpython",
+        "number": 149042,
+        "title": "fix http.cookies: replace backtracking regex with linear-time pattern to prevent ReDoS",
+        "url": "https://github.com/python/cpython/pull/149042",
+        "stars": 78058,
         "language": "Python"
       },
       {
-        "repo": "RekhuGopal/PythonHacks",
-        "number": 17,
-        "title": "fix: replace bare except with ClientError in glue_crawler.py",
-        "url": "https://github.com/RekhuGopal/PythonHacks/pull/17",
-        "stars": 516,
+        "repo": "redis/redis",
+        "number": 15117,
+        "title": "fix rdb: guard streamFreeNACK calls with NULL checks",
+        "url": "https://github.com/redis/redis/pull/15117",
+        "stars": 78044,
+        "language": "C"
+      },
+      {
+        "repo": "ansible/ansible",
+        "number": 86899,
+        "title": "fix cli: pager_pipe() accepts optional pager arg (closes #86898)",
+        "url": "https://github.com/ansible/ansible/pull/86899",
+        "stars": 71830,
         "language": "Python"
       },
       {
-        "repo": "laspy/laspy",
-        "number": 369,
-        "title": "fix: replace bare except with except Exception in open_las",
-        "url": "https://github.com/laspy/laspy/pull/369",
-        "stars": 511,
+        "repo": "BerriAI/litellm",
+        "number": 28738,
+        "title": "fix: ensure synthetic usage chunk has choices:[] per OpenAI spec",
+        "url": "https://github.com/BerriAI/litellm/pull/28738",
+        "stars": 64645,
         "language": "Python"
       },
       {
-        "repo": "Manisso/Crips",
-        "number": 13,
-        "title": "fix: modernize Python 2 syntax to Python 3",
-        "url": "https://github.com/Manisso/Crips/pull/13",
-        "stars": 506,
-        "language": "Python"
+        "repo": "rails/rails",
+        "number": 57263,
+        "title": "fix routing: mount inside constraints host: block no longer raises ArgumentError",
+        "url": "https://github.com/rails/rails/pull/57263",
+        "stars": 59233,
+        "language": "Ruby"
       },
       {
-        "repo": "NTMC-Community/MatchZoo-py",
-        "number": 169,
-        "title": "fix: prevent duplicate data when using multiple DataLoader workers",
-        "url": "https://github.com/NTMC-Community/MatchZoo-py/pull/169",
-        "stars": 500,
-        "language": "Python"
-      },
-      {
-        "repo": "peterh/pyobd",
-        "number": 9,
-        "title": "fix: convert Python 2 print statements to Python 3 syntax",
-        "url": "https://github.com/peterh/pyobd/pull/9",
-        "stars": 471,
+        "repo": "run-llama/llama_index",
+        "number": 22067,
+        "title": "fix(ag-ui): record ToolMessage for frontend tool_call_ids at suspend boundary",
+        "url": "https://github.com/run-llama/llama_index/pull/22067",
+        "stars": 53176,
         "language": "Python"
       },
       {

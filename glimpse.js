@@ -9,7 +9,7 @@ const TILE_ROWS = 13;
 const SEED_MS = 280;
 const FACE_HOLD_MS = 6000;
 const TEMPO = 0.5;
-const CYCLE = { first: [700, 1100], gap: [1000, 1000], pause: [1000, 1000], retry: 4000, restart: 7000, touchRestart: 3000 };
+const CYCLE = { first: [700, 1100], gap: [1800, 2600], pause: [2600, 3600], retry: 4000, restart: 7000, touchRestart: 3000 };
 let INK = "235, 230, 219";
 let BG = "#050505";
 const GLYPHS = "░▒▓/\\<>+=*#%&@$0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
@@ -18,8 +18,8 @@ const VANISH = [8, 28];
 const EDIT_ALPHA = 0.95;
 const MESSAGE_ALPHA = 0.97;
 const MESSAGES = [
-  ["i build", "the things", "i want to use."],
-  ["and make them", "feel like somewhere", "i want to be."],
+  ["35B parameters inside 6GB VRAM.", "No API wrapper.", "Just binary surgery."],
+  ["SIMD coders, C++20 engines, ROS2 SLAM.", "Hand-built from scratch.", "Running on consumer silicon."],
 ];
 const MSG_MX = 6;
 const MSG_MY = 6;
@@ -36,7 +36,7 @@ const NOTE_TEXT = "// edge ai, compression, systems & strategy.";
 const touchMode = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
 // Bump when face.webm / face.mp4 / face-track.json / wall.json change. These files are fetched by script, and browsers can keep old copies of
 // script-initiated fetches even through a hard refresh; a new ?v= makes the old cache entries unreachable.
-const ASSET_V = "20261123-orig-face";
+const ASSET_V = "20261207-flaunt-v2";
 const FACE_FONT_PX = 5.5;
 const EM_TOP = 1025 / 1300;
 const GLYPH_Y = 1 + FONT_PX * EM_TOP;
@@ -2917,7 +2917,7 @@ async function ghostTerminal(token) {
   placeStatus();
   nvimDraw(t, v);
   nvimCursor(t, v, caret);
-  await sleep(beat(450, 650));
+  await sleep(beat(1100, 1500));
   if (!alive()) return true;
   const rows = t.H - 2;
   const want = ri(2, 3);
@@ -3009,7 +3009,7 @@ async function ghostTerminal(token) {
     v.cmd = `"${name}" written`;
     nvimCommand(t, v);
     nvimCursor(t, v, caret);
-    await sleep(beat(700, 1000));
+    await sleep(beat(4200, 5600));
     if (!alive()) return true;
     const run = RUNS[objectKind(t.file)];
     if (run) {
