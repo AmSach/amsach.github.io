@@ -18,9 +18,21 @@ const VANISH = [8, 28];
 const EDIT_ALPHA = 0.95;
 const MESSAGE_ALPHA = 0.97;
 const MESSAGES = [
-  ["35B parameters inside 6GB VRAM.", "No API wrapper.", "Just binary surgery."],
+  ["Zero integer division.", "Dual-lane SIMD range coding.", "378.7 MB/s pure C++."],
   ["SIMD coders, C++20 engines, ROS2 SLAM.", "Hand-built from scratch.", "Running on consumer silicon."],
+  ["62.5% dormant MoE weights sliced.", "101 tok/s local decode.", "Inside 6GB laptop VRAM."],
+  ["No Unity. No Unreal. No DLLs.", "3D rasterizer + WAV audio.", "Inside one 400KB Win32 EXE."],
+  ["Continuous RK4 Neural ODEs.", "Zero KV cache explosion.", "Flat O(1) VRAM scaling."],
+  ["20 Hz 3D LiDAR + 200 Hz IMU.", "Wait-free C++17 octree.", "Sub-100ms on 4GB Jetson Nano."],
+  ["Pack 99% of KV cache to 2-bit.", "Shield the 1% outliers.", "Fit 70B logic into 8GB RAM."],
+  ["117 public repos shipped.", "182 upstream PRs authored.", "Hardware keeps the score."],
 ];
+let nextMessageIdx = Math.floor(Math.random() * MESSAGES.length);
+function nextCommentMessage() {
+  const pick = MESSAGES[nextMessageIdx % MESSAGES.length];
+  nextMessageIdx = (nextMessageIdx + 1) % MESSAGES.length;
+  return pick.join(" ");
+}
 const MSG_MX = 6;
 const MSG_MY = 6;
 const MSG_MY_FACE = 11;
@@ -1618,7 +1630,7 @@ async function workAct(alive) {
 
 async function sayAct(alive) {
   const token = ghost.token;
-  await ghostComment(MESSAGES[0].join(" "), token);
+  await ghostComment(nextCommentMessage(), token);
   tidyGhost(token);
   return alive() && Boolean(message?.done);
 }
@@ -1644,7 +1656,7 @@ async function faceAct(alive) {
   if (!started) return false;
   if (!(await until(() => !block, alive, 30000))) return false;
   const next = ghost.token;
-  await ghostComment(MESSAGES[1].join(" "), next);
+  await ghostComment(nextCommentMessage(), next);
   tidyGhost(next);
   return alive() && Boolean(message?.done);
 }
